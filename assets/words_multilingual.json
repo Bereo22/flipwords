@@ -1,0 +1,6554 @@
+[
+  {
+    "id": 1,
+    "en": "prioritize",
+    "tr": "öncelik vermek",
+    "es": "priorizar",
+    "de": "priorisieren",
+    "fr": "prioriser"
+  },
+  {
+    "id": 2,
+    "en": "probable",
+    "tr": "muhtemel",
+    "es": "probable",
+    "de": "wahrscheinlich",
+    "fr": "probable"
+  },
+  {
+    "id": 3,
+    "en": "proceed",
+    "tr": "devam etmek",
+    "es": "proceder",
+    "de": "fortfahren",
+    "fr": "procéder"
+  },
+  {
+    "id": 4,
+    "en": "process",
+    "tr": "süreç / işlem",
+    "es": "proceso",
+    "de": "Verfahren",
+    "fr": "processus"
+  },
+  {
+    "id": 5,
+    "en": "proclaim",
+    "tr": "ilan etmek",
+    "es": "proclamar",
+    "de": "verkünden",
+    "fr": "proclamer"
+  },
+  {
+    "id": 6,
+    "en": "procure",
+    "tr": "sağlamak / temin etmek",
+    "es": "obtener",
+    "de": "beschaffen",
+    "fr": "procurer"
+  },
+  {
+    "id": 7,
+    "en": "produce",
+    "tr": "üretmek",
+    "es": "producir",
+    "de": "produzieren",
+    "fr": "produire"
+  },
+  {
+    "id": 8,
+    "en": "professional",
+    "tr": "mesleki / profesyonel",
+    "es": "profesional",
+    "de": "Professional",
+    "fr": "professionnel"
+  },
+  {
+    "id": 9,
+    "en": "profitable",
+    "tr": "kârlı",
+    "es": "rentable",
+    "de": "profitabel",
+    "fr": "rentable"
+  },
+  {
+    "id": 10,
+    "en": "prominent",
+    "tr": "öne çıkan / önemli",
+    "es": "prominente",
+    "de": "prominent",
+    "fr": "éminent"
+  },
+  {
+    "id": 11,
+    "en": "promote",
+    "tr": "teşvik etmek / desteklemek",
+    "es": "promover",
+    "de": "fördern",
+    "fr": "promouvoir"
+  },
+  {
+    "id": 12,
+    "en": "prompt",
+    "tr": "çabuk / hemen",
+    "es": "inmediato",
+    "de": "prompt",
+    "fr": "rapide"
+  },
+  {
+    "id": 13,
+    "en": "pronounce",
+    "tr": "telaffuz etmek / ilan etmek",
+    "es": "pronunciar",
+    "de": "aussprechen",
+    "fr": "prononcer"
+  },
+  {
+    "id": 14,
+    "en": "proportion",
+    "tr": "oran / kısım",
+    "es": "proporción",
+    "de": "Anteil",
+    "fr": "proportion"
+  },
+  {
+    "id": 15,
+    "en": "prospective",
+    "tr": "olası / potansiyel",
+    "es": "futuro",
+    "de": "prospektiv",
+    "fr": "éventuel"
+  },
+  {
+    "id": 16,
+    "en": "prosper",
+    "tr": "başarılı olmak / gelişmek",
+    "es": "prosperar",
+    "de": "gedeihen",
+    "fr": "prospérer"
+  },
+  {
+    "id": 17,
+    "en": "protect",
+    "tr": "korumak",
+    "es": "proteger",
+    "de": "schützen",
+    "fr": "protéger"
+  },
+  {
+    "id": 18,
+    "en": "protest",
+    "tr": "protesto etmek",
+    "es": "protesta",
+    "de": "Protest",
+    "fr": "protestation"
+  },
+  {
+    "id": 19,
+    "en": "provide",
+    "tr": "sağlamak",
+    "es": "proporcionar",
+    "de": "bieten",
+    "fr": "fournir"
+  },
+  {
+    "id": 20,
+    "en": "public",
+    "tr": "halk / kamu",
+    "es": "público",
+    "de": "öffentlich",
+    "fr": "publique"
+  },
+  {
+    "id": 21,
+    "en": "publish",
+    "tr": "yayınlamak",
+    "es": "publicar",
+    "de": "veröffentlichen",
+    "fr": "publier"
+  },
+  {
+    "id": 22,
+    "en": "purpose",
+    "tr": "amaç",
+    "es": "objetivo",
+    "de": "Zweck",
+    "fr": "but"
+  },
+  {
+    "id": 23,
+    "en": "pursue",
+    "tr": "takip etmek / sürdürmek",
+    "es": "buscar",
+    "de": "verfolgen",
+    "fr": "poursuivre"
+  },
+  {
+    "id": 24,
+    "en": "qualify",
+    "tr": "nitelikli olmak / hak kazanmak",
+    "es": "calificar",
+    "de": "qualifizieren",
+    "fr": "qualifier"
+  },
+  {
+    "id": 25,
+    "en": "quality",
+    "tr": "kalite / nitelik",
+    "es": "calidad",
+    "de": "Qualität",
+    "fr": "qualité"
+  },
+  {
+    "id": 26,
+    "en": "quantify",
+    "tr": "ölçmek / sayısallaştırmak",
+    "es": "cuantificar",
+    "de": "quantifizieren",
+    "fr": "quantifier"
+  },
+  {
+    "id": 27,
+    "en": "radical",
+    "tr": "köklü / radikal",
+    "es": "radical",
+    "de": "Radikale",
+    "fr": "radical"
+  },
+  {
+    "id": 28,
+    "en": "range",
+    "tr": "aralık / çeşit",
+    "es": "rango",
+    "de": "Reichweite",
+    "fr": "gamme"
+  },
+  {
+    "id": 29,
+    "en": "rational",
+    "tr": "mantıklı",
+    "es": "racional",
+    "de": "rational",
+    "fr": "rationnel"
+  },
+  {
+    "id": 30,
+    "en": "react",
+    "tr": "tepki göstermek",
+    "es": "reaccionar",
+    "de": "reagieren",
+    "fr": "réagir"
+  },
+  {
+    "id": 31,
+    "en": "reason",
+    "tr": "sebep / mantık",
+    "es": "razón",
+    "de": "Grund",
+    "fr": "raison"
+  },
+  {
+    "id": 32,
+    "en": "rebalance",
+    "tr": "yeniden dengelemek",
+    "es": "reequilibrar",
+    "de": "wieder ins Gleichgewicht bringen",
+    "fr": "rééquilibrer"
+  },
+  {
+    "id": 33,
+    "en": "rebound",
+    "tr": "toparlanmak / geri dönmek",
+    "es": "rebote",
+    "de": "Rebound",
+    "fr": "rebond"
+  },
+  {
+    "id": 34,
+    "en": "recall",
+    "tr": "hatırlamak / geri çağırmak",
+    "es": "recordar",
+    "de": "abrufen",
+    "fr": "rappel"
+  },
+  {
+    "id": 35,
+    "en": "receive",
+    "tr": "almak",
+    "es": "recibir",
+    "de": "erhalten",
+    "fr": "recevoir"
+  },
+  {
+    "id": 36,
+    "en": "recognize",
+    "tr": "tanımak / kabul etmek",
+    "es": "reconocer",
+    "de": "erkennen",
+    "fr": "reconnaître"
+  },
+  {
+    "id": 37,
+    "en": "recommend",
+    "tr": "tavsiye etmek",
+    "es": "recomendar",
+    "de": "empfehlen",
+    "fr": "recommander"
+  },
+  {
+    "id": 38,
+    "en": "record",
+    "tr": "kaydetmek / kayıt",
+    "es": "registro",
+    "de": "aufzeichnen",
+    "fr": "enregistrer"
+  },
+  {
+    "id": 39,
+    "en": "recover",
+    "tr": "iyileşmek / toparlanmak",
+    "es": "recuperar",
+    "de": "genesen",
+    "fr": "récupérer"
+  },
+  {
+    "id": 40,
+    "en": "recruit",
+    "tr": "işe almak / almak",
+    "es": "recluta",
+    "de": "rekrutieren",
+    "fr": "recruter"
+  },
+  {
+    "id": 41,
+    "en": "reduce",
+    "tr": "azaltmak",
+    "es": "reducir",
+    "de": "reduzieren",
+    "fr": "réduire"
+  },
+  {
+    "id": 42,
+    "en": "refer",
+    "tr": "atıfta bulunmak / başvurmak",
+    "es": "referirse",
+    "de": "verweisen",
+    "fr": "référer"
+  },
+  {
+    "id": 43,
+    "en": "reflect",
+    "tr": "yansıtmak / düşünmek",
+    "es": "reflejar",
+    "de": "reflektieren",
+    "fr": "refléter"
+  },
+  {
+    "id": 44,
+    "en": "reform",
+    "tr": "reform yapmak",
+    "es": "reforma",
+    "de": "Reform",
+    "fr": "réforme"
+  },
+  {
+    "id": 45,
+    "en": "refute",
+    "tr": "çürütmek / reddetmek",
+    "es": "refutar",
+    "de": "widerlegen",
+    "fr": "réfuter"
+  },
+  {
+    "id": 46,
+    "en": "regard",
+    "tr": "saymak / bakmak",
+    "es": "respecto",
+    "de": "betrachten",
+    "fr": "égard"
+  },
+  {
+    "id": 47,
+    "en": "regulate",
+    "tr": "düzenlemek",
+    "es": "regular",
+    "de": "regulieren",
+    "fr": "réglementer"
+  },
+  {
+    "id": 48,
+    "en": "reinforce",
+    "tr": "güçlendirmek",
+    "es": "reforzarse",
+    "de": "verstärken",
+    "fr": "renforcer"
+  },
+  {
+    "id": 49,
+    "en": "reject",
+    "tr": "reddetmek",
+    "es": "rechazar",
+    "de": "ablehnen",
+    "fr": "rejeter"
+  },
+  {
+    "id": 50,
+    "en": "relate",
+    "tr": "ilişkilendirmek",
+    "es": "relatar",
+    "de": "betreffen",
+    "fr": "se rapporter"
+  },
+  {
+    "id": 51,
+    "en": "relevant",
+    "tr": "ilgili",
+    "es": "importante",
+    "de": "relevant",
+    "fr": "pertinent"
+  },
+  {
+    "id": 52,
+    "en": "rely",
+    "tr": "güvenmek",
+    "es": "confiar",
+    "de": "verlassen",
+    "fr": "compter sur"
+  },
+  {
+    "id": 53,
+    "en": "remain",
+    "tr": "kalmak",
+    "es": "permanecer",
+    "de": "bleiben",
+    "fr": "rester"
+  },
+  {
+    "id": 54,
+    "en": "remark",
+    "tr": "yorum yapmak / belirtmek",
+    "es": "observación",
+    "de": "Bemerkung",
+    "fr": "remarque"
+  },
+  {
+    "id": 55,
+    "en": "remedy",
+    "tr": "çözüm / çare",
+    "es": "recurso",
+    "de": "Abhilfe",
+    "fr": "remède"
+  },
+  {
+    "id": 56,
+    "en": "remind",
+    "tr": "hatırlatmak",
+    "es": "recordar",
+    "de": "erinnern",
+    "fr": "rappeler"
+  },
+  {
+    "id": 57,
+    "en": "remove",
+    "tr": "kaldırmak",
+    "es": "eliminar",
+    "de": "entfernen",
+    "fr": "retirer"
+  },
+  {
+    "id": 58,
+    "en": "render",
+    "tr": "yapmak / sağlamak",
+    "es": "prestar",
+    "de": "machen",
+    "fr": "rendre"
+  },
+  {
+    "id": 59,
+    "en": "repair",
+    "tr": "onarmak",
+    "es": "reparar",
+    "de": "reparieren",
+    "fr": "réparation"
+  },
+  {
+    "id": 60,
+    "en": "replace",
+    "tr": "yerine koymak",
+    "es": "reemplazar",
+    "de": "ersetzen",
+    "fr": "remplacer"
+  },
+  {
+    "id": 61,
+    "en": "represent",
+    "tr": "temsil etmek",
+    "es": "representar",
+    "de": "darstellen",
+    "fr": "représenter"
+  },
+  {
+    "id": 62,
+    "en": "reproduce",
+    "tr": "çoğaltmak",
+    "es": "reproducir",
+    "de": "reproduzieren",
+    "fr": "reproduire"
+  },
+  {
+    "id": 63,
+    "en": "require",
+    "tr": "gerektirmek",
+    "es": "requerir",
+    "de": "erfordern",
+    "fr": "exiger"
+  },
+  {
+    "id": 64,
+    "en": "research",
+    "tr": "araştırmak / araştırma",
+    "es": "investigación",
+    "de": "Forschung",
+    "fr": "recherche"
+  },
+  {
+    "id": 65,
+    "en": "reside",
+    "tr": "ikamet etmek",
+    "es": "residir",
+    "de": "wohnen",
+    "fr": "résider"
+  },
+  {
+    "id": 66,
+    "en": "resist",
+    "tr": "direnmek",
+    "es": "resistir",
+    "de": "widerstehen",
+    "fr": "résister"
+  },
+  {
+    "id": 67,
+    "en": "resolve",
+    "tr": "çözmek / karara bağlamak",
+    "es": "resolver",
+    "de": "lösen",
+    "fr": "résoudre"
+  },
+  {
+    "id": 68,
+    "en": "respect",
+    "tr": "saygı göstermek",
+    "es": "respeto",
+    "de": "respektieren",
+    "fr": "respect"
+  },
+  {
+    "id": 69,
+    "en": "respond",
+    "tr": "yanıtlamak",
+    "es": "responder",
+    "de": "antworten",
+    "fr": "répondre"
+  },
+  {
+    "id": 70,
+    "en": "restore",
+    "tr": "geri getirmek",
+    "es": "restaurar",
+    "de": "wiederherstellen",
+    "fr": "restaurer"
+  },
+  {
+    "id": 71,
+    "en": "restrict",
+    "tr": "kısıtlamak",
+    "es": "restringir",
+    "de": "beschränken",
+    "fr": "limiter"
+  },
+  {
+    "id": 72,
+    "en": "result",
+    "tr": "sonuç",
+    "es": "resultado",
+    "de": "Ergebnis",
+    "fr": "résultat"
+  },
+  {
+    "id": 73,
+    "en": "retain",
+    "tr": "sürdürmek",
+    "es": "retener",
+    "de": "zurückbehalten",
+    "fr": "retenir"
+  },
+  {
+    "id": 74,
+    "en": "reveal",
+    "tr": "ortaya çıkarmak",
+    "es": "revelar",
+    "de": "aufdecken",
+    "fr": "révéler"
+  },
+  {
+    "id": 75,
+    "en": "reverse",
+    "tr": "tersine çevirmek",
+    "es": "contrarrestar",
+    "de": "umkehren",
+    "fr": "inverse"
+  },
+  {
+    "id": 76,
+    "en": "review",
+    "tr": "gözden geçirmek",
+    "es": "revisar",
+    "de": "Rezension",
+    "fr": "revoir"
+  },
+  {
+    "id": 77,
+    "en": "revise",
+    "tr": "gözden geçirmek / düzeltmek",
+    "es": "revisar",
+    "de": "überarbeiten",
+    "fr": "réviser"
+  },
+  {
+    "id": 78,
+    "en": "revolution",
+    "tr": "devrim",
+    "es": "revolución",
+    "de": "Revolution",
+    "fr": "révolution"
+  },
+  {
+    "id": 79,
+    "en": "rigorous",
+    "tr": "titiz / sıkı",
+    "es": "riguroso",
+    "de": "streng",
+    "fr": "rigoureux"
+  },
+  {
+    "id": 80,
+    "en": "role",
+    "tr": "rol",
+    "es": "role",
+    "de": "Rolle",
+    "fr": "rôle"
+  },
+  {
+    "id": 81,
+    "en": "rough",
+    "tr": "kabaca / pürüzlü",
+    "es": "bruto",
+    "de": "rauh",
+    "fr": "rugueux"
+  },
+  {
+    "id": 82,
+    "en": "rule",
+    "tr": "kural",
+    "es": "regla",
+    "de": "Regel",
+    "fr": "règle"
+  },
+  {
+    "id": 83,
+    "en": "satisfy",
+    "tr": "tatmin etmek",
+    "es": "satisfacer",
+    "de": "erfüllen",
+    "fr": "satisfaire"
+  },
+  {
+    "id": 84,
+    "en": "schedule",
+    "tr": "programlamak",
+    "es": "cronograma",
+    "de": "Zeitplan",
+    "fr": "calendrier"
+  },
+  {
+    "id": 85,
+    "en": "scope",
+    "tr": "kapsam / alan",
+    "es": "alcance",
+    "de": "Umfang",
+    "fr": "portée"
+  },
+  {
+    "id": 86,
+    "en": "sector",
+    "tr": "sektör / alan",
+    "es": "sector",
+    "de": "Sektor",
+    "fr": "secteur"
+  },
+  {
+    "id": 87,
+    "en": "secure",
+    "tr": "güvence altına almak",
+    "es": "seguro",
+    "de": "sicher",
+    "fr": "sécurisé"
+  },
+  {
+    "id": 88,
+    "en": "seek",
+    "tr": "aramak",
+    "es": "buscar",
+    "de": "suchen",
+    "fr": "chercher"
+  },
+  {
+    "id": 89,
+    "en": "select",
+    "tr": "seçmek",
+    "es": "seleccionar",
+    "de": "wählen",
+    "fr": "sélectionner"
+  },
+  {
+    "id": 90,
+    "en": "sequence",
+    "tr": "sıra / dizi",
+    "es": "secuencia",
+    "de": "Sequenz",
+    "fr": "séquence"
+  },
+  {
+    "id": 91,
+    "en": "shift",
+    "tr": "değişim / kayma",
+    "es": "cambio",
+    "de": "Schicht",
+    "fr": "changement"
+  },
+  {
+    "id": 92,
+    "en": "significant",
+    "tr": "önemli",
+    "es": "significativo",
+    "de": "bedeutsam",
+    "fr": "significatif"
+  },
+  {
+    "id": 93,
+    "en": "similar",
+    "tr": "benzer",
+    "es": "similar",
+    "de": "ähnlich",
+    "fr": "similaire"
+  },
+  {
+    "id": 94,
+    "en": "simulate",
+    "tr": "benzetim yapmak / taklit etmek",
+    "es": "simular",
+    "de": "simulieren",
+    "fr": "simuler"
+  },
+  {
+    "id": 95,
+    "en": "simultaneous",
+    "tr": "eş zamanlı",
+    "es": "simultáneo",
+    "de": "gleichzeitig",
+    "fr": "simultané"
+  },
+  {
+    "id": 96,
+    "en": "site",
+    "tr": "yer / alan",
+    "es": "sitio",
+    "de": "Website",
+    "fr": "site"
+  },
+  {
+    "id": 97,
+    "en": "slightly",
+    "tr": "hafifçe / biraz",
+    "es": "levemente",
+    "de": "leicht",
+    "fr": "légèrement"
+  },
+  {
+    "id": 98,
+    "en": "solution",
+    "tr": "çözüm",
+    "es": "solución",
+    "de": "Lösung",
+    "fr": "solution"
+  },
+  {
+    "id": 99,
+    "en": "source",
+    "tr": "kaynak",
+    "es": "fuente",
+    "de": "Quelle",
+    "fr": "source"
+  },
+  {
+    "id": 100,
+    "en": "specify",
+    "tr": "belirtmek",
+    "es": "especificar",
+    "de": "angeben",
+    "fr": "spécifier"
+  },
+  {
+    "id": 101,
+    "en": "impact",
+    "tr": "etki",
+    "es": "impacto",
+    "de": "Auswirkungen",
+    "fr": "impact"
+  },
+  {
+    "id": 102,
+    "en": "implement",
+    "tr": "uygulamak",
+    "es": "implementar",
+    "de": "implementieren",
+    "fr": "mettre en œuvre"
+  },
+  {
+    "id": 103,
+    "en": "imply",
+    "tr": "ima etmek",
+    "es": "implicar",
+    "de": "implizieren",
+    "fr": "impliquer"
+  },
+  {
+    "id": 104,
+    "en": "impose",
+    "tr": "dayatmak",
+    "es": "imponer",
+    "de": "auferlegen",
+    "fr": "imposer"
+  },
+  {
+    "id": 105,
+    "en": "incentive",
+    "tr": "teşvik",
+    "es": "incentivo",
+    "de": "Anreiz",
+    "fr": "incitation"
+  },
+  {
+    "id": 106,
+    "en": "incline",
+    "tr": "eğilimli olmak",
+    "es": "inclinación",
+    "de": "Neigung",
+    "fr": "inclinaison"
+  },
+  {
+    "id": 107,
+    "en": "include",
+    "tr": "içermek",
+    "es": "incluir",
+    "de": "enthalten",
+    "fr": "inclure"
+  },
+  {
+    "id": 108,
+    "en": "income",
+    "tr": "gelir",
+    "es": "ingreso",
+    "de": "Einkommen",
+    "fr": "revenu"
+  },
+  {
+    "id": 109,
+    "en": "incorporate",
+    "tr": "dahil etmek",
+    "es": "incorporar",
+    "de": "einarbeiten",
+    "fr": "intégrer"
+  },
+  {
+    "id": 110,
+    "en": "increase",
+    "tr": "artırmak",
+    "es": "aumentar",
+    "de": "Zunahme",
+    "fr": "augmenter"
+  },
+  {
+    "id": 111,
+    "en": "indicate",
+    "tr": "göstermek",
+    "es": "indicar",
+    "de": "angeben",
+    "fr": "indiquer"
+  },
+  {
+    "id": 112,
+    "en": "indirect",
+    "tr": "dolaylı",
+    "es": "indirecto",
+    "de": "indirekt",
+    "fr": "indirect"
+  },
+  {
+    "id": 113,
+    "en": "individual",
+    "tr": "birey / bireysel",
+    "es": "individual",
+    "de": "Person",
+    "fr": "individuel"
+  },
+  {
+    "id": 114,
+    "en": "induce",
+    "tr": "neden olmak / ikna etmek",
+    "es": "inducir",
+    "de": "induzieren",
+    "fr": "induire"
+  },
+  {
+    "id": 115,
+    "en": "inevitable",
+    "tr": "kaçınılmaz",
+    "es": "inevitable",
+    "de": "unvermeidlich",
+    "fr": "inévitable"
+  },
+  {
+    "id": 116,
+    "en": "influence",
+    "tr": "etkilemek",
+    "es": "influencia",
+    "de": "beeinflussen",
+    "fr": "influence"
+  },
+  {
+    "id": 117,
+    "en": "inform",
+    "tr": "bilgilendirmek",
+    "es": "informar",
+    "de": "informieren",
+    "fr": "informer"
+  },
+  {
+    "id": 118,
+    "en": "initial",
+    "tr": "ilk / başlangıç",
+    "es": "inicial",
+    "de": "anfänglich",
+    "fr": "initial"
+  },
+  {
+    "id": 119,
+    "en": "initiative",
+    "tr": "girişim",
+    "es": "iniciativa",
+    "de": "Initiative",
+    "fr": "initiative"
+  },
+  {
+    "id": 120,
+    "en": "innovate",
+    "tr": "yenilik yapmak",
+    "es": "innovar",
+    "de": "innovieren",
+    "fr": "innover"
+  },
+  {
+    "id": 121,
+    "en": "innovation",
+    "tr": "yenilik",
+    "es": "innovación",
+    "de": "Innovation",
+    "fr": "innovation"
+  },
+  {
+    "id": 122,
+    "en": "input",
+    "tr": "girdi / katkı",
+    "es": "aporte",
+    "de": "Eingang",
+    "fr": "saisir"
+  },
+  {
+    "id": 123,
+    "en": "insight",
+    "tr": "içgörü",
+    "es": "conocimiento",
+    "de": "Einblick",
+    "fr": "aperçu"
+  },
+  {
+    "id": 124,
+    "en": "inspect",
+    "tr": "incelemek",
+    "es": "inspeccionar",
+    "de": "überprüfen",
+    "fr": "inspecter"
+  },
+  {
+    "id": 125,
+    "en": "instance",
+    "tr": "örnek",
+    "es": "instancia",
+    "de": "Beispiel",
+    "fr": "exemple"
+  },
+  {
+    "id": 126,
+    "en": "integrate",
+    "tr": "bütünleştirmek / entegre etmek",
+    "es": "integrar",
+    "de": "integrieren",
+    "fr": "intégrer"
+  },
+  {
+    "id": 127,
+    "en": "intellectual",
+    "tr": "entelektüel / zihinsel",
+    "es": "intelectual",
+    "de": "intellektuell",
+    "fr": "intellectuel"
+  },
+  {
+    "id": 128,
+    "en": "intense",
+    "tr": "yoğun",
+    "es": "intenso",
+    "de": "intensiv",
+    "fr": "intense"
+  },
+  {
+    "id": 129,
+    "en": "interact",
+    "tr": "etkileşim kurmak",
+    "es": "interactuar",
+    "de": "interagieren",
+    "fr": "interagir"
+  },
+  {
+    "id": 130,
+    "en": "interest",
+    "tr": "ilgi / faiz",
+    "es": "interés",
+    "de": "Interesse",
+    "fr": "intérêt"
+  },
+  {
+    "id": 131,
+    "en": "internal",
+    "tr": "iç",
+    "es": "interno",
+    "de": "intern",
+    "fr": "interne"
+  },
+  {
+    "id": 132,
+    "en": "interpret",
+    "tr": "yorumlamak",
+    "es": "interpretar",
+    "de": "interpretieren",
+    "fr": "interpréter"
+  },
+  {
+    "id": 133,
+    "en": "intervene",
+    "tr": "müdahale etmek",
+    "es": "intervenir",
+    "de": "eingreifen",
+    "fr": "intervenir"
+  },
+  {
+    "id": 134,
+    "en": "invest",
+    "tr": "yatırım yapmak",
+    "es": "invertir",
+    "de": "investieren",
+    "fr": "investir"
+  },
+  {
+    "id": 135,
+    "en": "investigate",
+    "tr": "araştırmak",
+    "es": "investigar",
+    "de": "untersuchen",
+    "fr": "enquêter"
+  },
+  {
+    "id": 136,
+    "en": "involve",
+    "tr": "kapsamak / içermek",
+    "es": "involucrar",
+    "de": "einbeziehen",
+    "fr": "impliquer"
+  },
+  {
+    "id": 137,
+    "en": "issue",
+    "tr": "konu / sorun",
+    "es": "asunto",
+    "de": "Ausgabe",
+    "fr": "problème"
+  },
+  {
+    "id": 138,
+    "en": "item",
+    "tr": "madde / öğe",
+    "es": "artículo",
+    "de": "Artikel",
+    "fr": "article"
+  },
+  {
+    "id": 139,
+    "en": "justify",
+    "tr": "haklı çıkarmak",
+    "es": "justificar",
+    "de": "rechtfertigen",
+    "fr": "justifier"
+  },
+  {
+    "id": 140,
+    "en": "label",
+    "tr": "etiketlemek",
+    "es": "etiqueta",
+    "de": "Etikett",
+    "fr": "étiquette"
+  },
+  {
+    "id": 141,
+    "en": "layer",
+    "tr": "katman",
+    "es": "capa",
+    "de": "Schicht",
+    "fr": "couche"
+  },
+  {
+    "id": 142,
+    "en": "lead",
+    "tr": "öncülük etmek / yol göstermek",
+    "es": "dirigir",
+    "de": "führen",
+    "fr": "plomb"
+  },
+  {
+    "id": 143,
+    "en": "legislate",
+    "tr": "yasalaştırmak",
+    "es": "legislar",
+    "de": "Gesetze erlassen",
+    "fr": "légiférer"
+  },
+  {
+    "id": 144,
+    "en": "legitimate",
+    "tr": "meşru / yasal",
+    "es": "legítimo",
+    "de": "legitim",
+    "fr": "légitime"
+  },
+  {
+    "id": 145,
+    "en": "link",
+    "tr": "bağ / ilişki kurmak",
+    "es": "enlace",
+    "de": "Link",
+    "fr": "lien"
+  },
+  {
+    "id": 146,
+    "en": "location",
+    "tr": "konum",
+    "es": "ubicación",
+    "de": "Standort",
+    "fr": "emplacement"
+  },
+  {
+    "id": 147,
+    "en": "logic",
+    "tr": "mantık",
+    "es": "lógica",
+    "de": "Logik",
+    "fr": "logique"
+  },
+  {
+    "id": 148,
+    "en": "maintain",
+    "tr": "sürdürmek",
+    "es": "mantener",
+    "de": "pflegen",
+    "fr": "maintenir"
+  },
+  {
+    "id": 149,
+    "en": "major",
+    "tr": "ana / büyük",
+    "es": "importante",
+    "de": "wesentlich",
+    "fr": "majeur"
+  },
+  {
+    "id": 150,
+    "en": "manipulate",
+    "tr": "yönetmek / manipüle etmek",
+    "es": "manipular",
+    "de": "manipulieren",
+    "fr": "manipuler"
+  },
+  {
+    "id": 151,
+    "en": "margin",
+    "tr": "kenar / marj",
+    "es": "margen",
+    "de": "Marge",
+    "fr": "marge"
+  },
+  {
+    "id": 152,
+    "en": "mechanism",
+    "tr": "mekanizma",
+    "es": "mecanismo",
+    "de": "Mechanismus",
+    "fr": "mécanisme"
+  },
+  {
+    "id": 153,
+    "en": "mediate",
+    "tr": "arabuluculuk yapmak",
+    "es": "mediar",
+    "de": "vermitteln",
+    "fr": "médiat"
+  },
+  {
+    "id": 154,
+    "en": "mental",
+    "tr": "zihinsel",
+    "es": "mental",
+    "de": "mental",
+    "fr": "mental"
+  },
+  {
+    "id": 155,
+    "en": "method",
+    "tr": "yöntem",
+    "es": "método",
+    "de": "Verfahren",
+    "fr": "méthode"
+  },
+  {
+    "id": 156,
+    "en": "migrate",
+    "tr": "göç etmek",
+    "es": "emigrar",
+    "de": "wandern",
+    "fr": "émigrer"
+  },
+  {
+    "id": 157,
+    "en": "minimize",
+    "tr": "azaltmak / en aza indirmek",
+    "es": "minimizar",
+    "de": "minimieren",
+    "fr": "minimiser"
+  },
+  {
+    "id": 158,
+    "en": "monitor",
+    "tr": "izlemek",
+    "es": "monitor",
+    "de": "Monitor",
+    "fr": "moniteur"
+  },
+  {
+    "id": 159,
+    "en": "motivate",
+    "tr": "motive etmek",
+    "es": "motivar",
+    "de": "motivieren",
+    "fr": "motiver"
+  },
+  {
+    "id": 160,
+    "en": "mutual",
+    "tr": "karşılıklı",
+    "es": "mutual",
+    "de": "gegenseitig",
+    "fr": "mutuel"
+  },
+  {
+    "id": 161,
+    "en": "neglect",
+    "tr": "ihmal etmek",
+    "es": "descuido",
+    "de": "Vernachlässigung",
+    "fr": "négligence"
+  },
+  {
+    "id": 162,
+    "en": "neutral",
+    "tr": "tarafsız",
+    "es": "neutral",
+    "de": "neutral",
+    "fr": "neutre"
+  },
+  {
+    "id": 163,
+    "en": "network",
+    "tr": "ağ",
+    "es": "red",
+    "de": "Netzwerk",
+    "fr": "réseau"
+  },
+  {
+    "id": 164,
+    "en": "notable",
+    "tr": "dikkate değer",
+    "es": "notable",
+    "de": "bemerkenswert",
+    "fr": "notable"
+  },
+  {
+    "id": 165,
+    "en": "notion",
+    "tr": "fikir / kavram",
+    "es": "noción",
+    "de": "Vorstellung",
+    "fr": "notion"
+  },
+  {
+    "id": 166,
+    "en": "objective",
+    "tr": "amaç / nesnel",
+    "es": "objetivo",
+    "de": "Objektiv",
+    "fr": "objectif"
+  },
+  {
+    "id": 167,
+    "en": "obtain",
+    "tr": "elde etmek",
+    "es": "obtener",
+    "de": "erhalten",
+    "fr": "obtenir"
+  },
+  {
+    "id": 168,
+    "en": "occupy",
+    "tr": "işgal etmek",
+    "es": "ocupar",
+    "de": "besetzen",
+    "fr": "occuper"
+  },
+  {
+    "id": 169,
+    "en": "offset",
+    "tr": "dengelemek",
+    "es": "compensar",
+    "de": "versetzt",
+    "fr": "compenser"
+  },
+  {
+    "id": 170,
+    "en": "ongoing",
+    "tr": "devam eden",
+    "es": "en curso",
+    "de": "fortlaufend",
+    "fr": "en cours"
+  },
+  {
+    "id": 171,
+    "en": "option",
+    "tr": "seçenek",
+    "es": "opción",
+    "de": "Option",
+    "fr": "option"
+  },
+  {
+    "id": 172,
+    "en": "orient",
+    "tr": "yönlendirmek",
+    "es": "orientar",
+    "de": "Orient",
+    "fr": "Orient"
+  },
+  {
+    "id": 173,
+    "en": "output",
+    "tr": "çıktı",
+    "es": "producción",
+    "de": "Ausgabe",
+    "fr": "sortir"
+  },
+  {
+    "id": 174,
+    "en": "overall",
+    "tr": "genel olarak",
+    "es": "en general",
+    "de": "gesamt",
+    "fr": "dans l'ensemble"
+  },
+  {
+    "id": 175,
+    "en": "overlap",
+    "tr": "örtüşmek",
+    "es": "superposición",
+    "de": "überlappen",
+    "fr": "chevaucher"
+  },
+  {
+    "id": 176,
+    "en": "panel",
+    "tr": "kurul / grup",
+    "es": "panel",
+    "de": "Panel",
+    "fr": "panneau"
+  },
+  {
+    "id": 177,
+    "en": "parameter",
+    "tr": "parametre",
+    "es": "parámetro",
+    "de": "Parameter",
+    "fr": "paramètre"
+  },
+  {
+    "id": 178,
+    "en": "participate",
+    "tr": "katılmak",
+    "es": "participar",
+    "de": "teilnehmen",
+    "fr": "participer"
+  },
+  {
+    "id": 179,
+    "en": "particular",
+    "tr": "özel / belirli",
+    "es": "particular",
+    "de": "besondere",
+    "fr": "particulier"
+  },
+  {
+    "id": 180,
+    "en": "perceive",
+    "tr": "algılamak",
+    "es": "percibir",
+    "de": "wahrnehmen",
+    "fr": "percevoir"
+  },
+  {
+    "id": 181,
+    "en": "perform",
+    "tr": "yapmak / yerine getirmek",
+    "es": "llevar a cabo",
+    "de": "durchführen",
+    "fr": "effectuer"
+  },
+  {
+    "id": 182,
+    "en": "persist",
+    "tr": "devam etmek / ısrar etmek",
+    "es": "persistir",
+    "de": "bestehen",
+    "fr": "persister"
+  },
+  {
+    "id": 183,
+    "en": "perspective",
+    "tr": "bakış açısı",
+    "es": "perspectiva",
+    "de": "Perspektive",
+    "fr": "perspective"
+  },
+  {
+    "id": 184,
+    "en": "phenomenon",
+    "tr": "olgu / fenomen",
+    "es": "fenómeno",
+    "de": "Phänomen",
+    "fr": "phénomène"
+  },
+  {
+    "id": 185,
+    "en": "policy",
+    "tr": "politika",
+    "es": "política",
+    "de": "Politik",
+    "fr": "politique"
+  },
+  {
+    "id": 186,
+    "en": "portion",
+    "tr": "bölüm / parça",
+    "es": "parte",
+    "de": "Portion",
+    "fr": "partie"
+  },
+  {
+    "id": 187,
+    "en": "pose",
+    "tr": "oluşturmak / poz vermek",
+    "es": "pose",
+    "de": "Pose",
+    "fr": "pose"
+  },
+  {
+    "id": 188,
+    "en": "potential",
+    "tr": "potansiyel",
+    "es": "potencial",
+    "de": "Potenzial",
+    "fr": "potentiel"
+  },
+  {
+    "id": 189,
+    "en": "precede",
+    "tr": "önce gelmek",
+    "es": "preceder",
+    "de": "vorausgehen",
+    "fr": "précéder"
+  },
+  {
+    "id": 190,
+    "en": "precise",
+    "tr": "kesin",
+    "es": "preciso",
+    "de": "präzise",
+    "fr": "précis"
+  },
+  {
+    "id": 191,
+    "en": "predict",
+    "tr": "tahmin etmek",
+    "es": "predecir",
+    "de": "vorhersagen",
+    "fr": "prédire"
+  },
+  {
+    "id": 192,
+    "en": "preliminary",
+    "tr": "ön / ilk",
+    "es": "preliminar",
+    "de": "vorläufig",
+    "fr": "préliminaire"
+  },
+  {
+    "id": 193,
+    "en": "prescribe",
+    "tr": "reçetelemek / önermek",
+    "es": "prescribir",
+    "de": "verschreiben",
+    "fr": "prescrire"
+  },
+  {
+    "id": 194,
+    "en": "presence",
+    "tr": "varlık",
+    "es": "presencia",
+    "de": "Gegenwart",
+    "fr": "présence"
+  },
+  {
+    "id": 195,
+    "en": "preserve",
+    "tr": "korumak",
+    "es": "preservar",
+    "de": "bewahren",
+    "fr": "préserver"
+  },
+  {
+    "id": 196,
+    "en": "presume",
+    "tr": "varsaymak",
+    "es": "presumir",
+    "de": "vermuten",
+    "fr": "présumer"
+  },
+  {
+    "id": 197,
+    "en": "previous",
+    "tr": "önceki",
+    "es": "anterior",
+    "de": "vorherige",
+    "fr": "précédent"
+  },
+  {
+    "id": 198,
+    "en": "primary",
+    "tr": "birincil / temel",
+    "es": "primario",
+    "de": "primär",
+    "fr": "primaire"
+  },
+  {
+    "id": 199,
+    "en": "prior",
+    "tr": "önceki",
+    "es": "previo",
+    "de": "vor",
+    "fr": "avant"
+  },
+  {
+    "id": 200,
+    "en": "priority",
+    "tr": "öncelik",
+    "es": "prioridad",
+    "de": "Priorität",
+    "fr": "priorité"
+  },
+  {
+    "id": 201,
+    "en": "debate",
+    "tr": "tartışma",
+    "es": "debate",
+    "de": "Debatte",
+    "fr": "débat"
+  },
+  {
+    "id": 202,
+    "en": "decade",
+    "tr": "on yıl",
+    "es": "década",
+    "de": "Jahrzehnt",
+    "fr": "décennie"
+  },
+  {
+    "id": 203,
+    "en": "decisive",
+    "tr": "belirleyici",
+    "es": "decisivo",
+    "de": "entscheidend",
+    "fr": "décisif"
+  },
+  {
+    "id": 204,
+    "en": "declare",
+    "tr": "ilan etmek / duyurmak",
+    "es": "declarar",
+    "de": "erklären",
+    "fr": "déclarer"
+  },
+  {
+    "id": 205,
+    "en": "dedicate",
+    "tr": "adamak",
+    "es": "dedicar",
+    "de": "widmen",
+    "fr": "consacrer"
+  },
+  {
+    "id": 206,
+    "en": "defend",
+    "tr": "savunmak",
+    "es": "defender",
+    "de": "verteidigen",
+    "fr": "défendre"
+  },
+  {
+    "id": 207,
+    "en": "define",
+    "tr": "tanımlamak",
+    "es": "definir",
+    "de": "definieren",
+    "fr": "définir"
+  },
+  {
+    "id": 208,
+    "en": "definite",
+    "tr": "kesin",
+    "es": "definido",
+    "de": "definitiv",
+    "fr": "précis"
+  },
+  {
+    "id": 209,
+    "en": "demonstrate",
+    "tr": "göstermek",
+    "es": "demostrar",
+    "de": "zeigen",
+    "fr": "démontrer"
+  },
+  {
+    "id": 210,
+    "en": "denote",
+    "tr": "belirtmek",
+    "es": "denotar",
+    "de": "bezeichnen",
+    "fr": "indiquer"
+  },
+  {
+    "id": 211,
+    "en": "depend",
+    "tr": "bağlı olmak",
+    "es": "depender",
+    "de": "abhängen",
+    "fr": "dépendre"
+  },
+  {
+    "id": 212,
+    "en": "depict",
+    "tr": "tasvir etmek / göstermek",
+    "es": "representar",
+    "de": "abbilden",
+    "fr": "représenter"
+  },
+  {
+    "id": 213,
+    "en": "derive",
+    "tr": "türetmek / elde etmek",
+    "es": "derivar",
+    "de": "ableiten",
+    "fr": "dériver"
+  },
+  {
+    "id": 214,
+    "en": "descend",
+    "tr": "inmek / soyundan gelmek",
+    "es": "bajar",
+    "de": "absteigen",
+    "fr": "descendre"
+  },
+  {
+    "id": 215,
+    "en": "describe",
+    "tr": "tanımlamak",
+    "es": "describir",
+    "de": "beschreiben",
+    "fr": "décrire"
+  },
+  {
+    "id": 216,
+    "en": "design",
+    "tr": "tasarlamak",
+    "es": "diseño",
+    "de": "Design",
+    "fr": "conception"
+  },
+  {
+    "id": 217,
+    "en": "desire",
+    "tr": "arzu etmek",
+    "es": "deseo",
+    "de": "Wunsch",
+    "fr": "désir"
+  },
+  {
+    "id": 218,
+    "en": "despite",
+    "tr": "rağmen",
+    "es": "a pesar de",
+    "de": "trotz",
+    "fr": "malgré"
+  },
+  {
+    "id": 219,
+    "en": "detect",
+    "tr": "tespit etmek",
+    "es": "detectar",
+    "de": "erkennen",
+    "fr": "détecter"
+  },
+  {
+    "id": 220,
+    "en": "determine",
+    "tr": "belirlemek",
+    "es": "determinar",
+    "de": "bestimmen",
+    "fr": "déterminer"
+  },
+  {
+    "id": 221,
+    "en": "devote",
+    "tr": "adamak",
+    "es": "dedicar",
+    "de": "widmen",
+    "fr": "consacrer"
+  },
+  {
+    "id": 222,
+    "en": "differ",
+    "tr": "farklı olmak",
+    "es": "diferir de",
+    "de": "abweichen",
+    "fr": "différer"
+  },
+  {
+    "id": 223,
+    "en": "dimension",
+    "tr": "boyut",
+    "es": "dimensión",
+    "de": "Dimension",
+    "fr": "dimension"
+  },
+  {
+    "id": 224,
+    "en": "diminish",
+    "tr": "azaltmak",
+    "es": "disminuir",
+    "de": "verringern",
+    "fr": "diminuer"
+  },
+  {
+    "id": 225,
+    "en": "direct",
+    "tr": "yönlendirmek",
+    "es": "directo",
+    "de": "direkt",
+    "fr": "direct"
+  },
+  {
+    "id": 226,
+    "en": "disclose",
+    "tr": "açıklamak",
+    "es": "revelar",
+    "de": "offenbaren",
+    "fr": "divulguer"
+  },
+  {
+    "id": 227,
+    "en": "discriminate",
+    "tr": "ayırt etmek / ayrım yapmak",
+    "es": "discriminar",
+    "de": "diskriminieren",
+    "fr": "discriminer"
+  },
+  {
+    "id": 228,
+    "en": "discuss",
+    "tr": "tartışmak",
+    "es": "conversar",
+    "de": "diskutieren",
+    "fr": "discuter"
+  },
+  {
+    "id": 229,
+    "en": "disease",
+    "tr": "hastalık",
+    "es": "enfermedad",
+    "de": "Krankheit",
+    "fr": "maladie"
+  },
+  {
+    "id": 230,
+    "en": "dismiss",
+    "tr": "reddetmek / işten çıkarmak",
+    "es": "despedir",
+    "de": "zurückweisen",
+    "fr": "rejeter"
+  },
+  {
+    "id": 231,
+    "en": "display",
+    "tr": "göstermek / sergilemek",
+    "es": "mostrar",
+    "de": "Anzeige",
+    "fr": "afficher"
+  },
+  {
+    "id": 232,
+    "en": "dispose",
+    "tr": "elden çıkarmak",
+    "es": "disponer",
+    "de": "entsorgen",
+    "fr": "disposer"
+  },
+  {
+    "id": 233,
+    "en": "distinct",
+    "tr": "farklı / belirgin",
+    "es": "distinto",
+    "de": "unterscheidbar",
+    "fr": "distinct"
+  },
+  {
+    "id": 234,
+    "en": "distinguish",
+    "tr": "ayırt etmek",
+    "es": "distinguir",
+    "de": "unterscheiden",
+    "fr": "distinguer"
+  },
+  {
+    "id": 235,
+    "en": "distribute",
+    "tr": "dağıtmak",
+    "es": "distribuir",
+    "de": "verteilen",
+    "fr": "distribuer"
+  },
+  {
+    "id": 236,
+    "en": "diverse",
+    "tr": "çeşitli",
+    "es": "diverso",
+    "de": "vielfältig",
+    "fr": "divers"
+  },
+  {
+    "id": 237,
+    "en": "divert",
+    "tr": "yön değiştirmek / saptırmak",
+    "es": "desviar",
+    "de": "umleiten",
+    "fr": "dérouter"
+  },
+  {
+    "id": 238,
+    "en": "document",
+    "tr": "belgelemek",
+    "es": "documento",
+    "de": "dokumentieren",
+    "fr": "document"
+  },
+  {
+    "id": 239,
+    "en": "dominate",
+    "tr": "hakim olmak",
+    "es": "dominar",
+    "de": "dominieren",
+    "fr": "dominer"
+  },
+  {
+    "id": 240,
+    "en": "drastic",
+    "tr": "sert / köklü",
+    "es": "drástico",
+    "de": "drastisch",
+    "fr": "radical"
+  },
+  {
+    "id": 241,
+    "en": "duplicate",
+    "tr": "kopyalamak",
+    "es": "duplicado",
+    "de": "Duplikat",
+    "fr": "double"
+  },
+  {
+    "id": 242,
+    "en": "dynamic",
+    "tr": "dinamik",
+    "es": "dinámica",
+    "de": "dynamisch",
+    "fr": "dynamique"
+  },
+  {
+    "id": 243,
+    "en": "economic",
+    "tr": "ekonomik",
+    "es": "económico",
+    "de": "wirtschaftlich",
+    "fr": "économique"
+  },
+  {
+    "id": 244,
+    "en": "edit",
+    "tr": "düzenlemek",
+    "es": "editar",
+    "de": "bearbeiten",
+    "fr": "modifier"
+  },
+  {
+    "id": 245,
+    "en": "effective",
+    "tr": "etkili",
+    "es": "eficaz",
+    "de": "wirksam",
+    "fr": "efficace"
+  },
+  {
+    "id": 246,
+    "en": "elaborate",
+    "tr": "ayrıntılı",
+    "es": "elaborar",
+    "de": "durchdacht",
+    "fr": "élaborer"
+  },
+  {
+    "id": 247,
+    "en": "element",
+    "tr": "öğe / unsur",
+    "es": "elemento",
+    "de": "Element",
+    "fr": "élément"
+  },
+  {
+    "id": 248,
+    "en": "eliminate",
+    "tr": "ortadan kaldırmak",
+    "es": "eliminar",
+    "de": "beseitigen",
+    "fr": "éliminer"
+  },
+  {
+    "id": 249,
+    "en": "emerge",
+    "tr": "ortaya çıkmak",
+    "es": "surgir",
+    "de": "auftauchen",
+    "fr": "émerger"
+  },
+  {
+    "id": 250,
+    "en": "emphasize",
+    "tr": "vurgulamak",
+    "es": "enfatizar",
+    "de": "betonen",
+    "fr": "souligner"
+  },
+  {
+    "id": 251,
+    "en": "empirical",
+    "tr": "deneysel",
+    "es": "empírico",
+    "de": "empirisch",
+    "fr": "empirique"
+  },
+  {
+    "id": 252,
+    "en": "enable",
+    "tr": "mümkün kılmak",
+    "es": "permitir",
+    "de": "aktivieren",
+    "fr": "activer"
+  },
+  {
+    "id": 253,
+    "en": "encounter",
+    "tr": "karşılaşmak",
+    "es": "encontrar",
+    "de": "begegnen",
+    "fr": "rencontre"
+  },
+  {
+    "id": 254,
+    "en": "encourage",
+    "tr": "teşvik etmek",
+    "es": "alentar",
+    "de": "ermutigen",
+    "fr": "encourager"
+  },
+  {
+    "id": 255,
+    "en": "enhance",
+    "tr": "artırmak / geliştirmek",
+    "es": "mejorar",
+    "de": "erweitern",
+    "fr": "améliorer"
+  },
+  {
+    "id": 256,
+    "en": "enormous",
+    "tr": "büyük / muazzam",
+    "es": "enorme",
+    "de": "enorm",
+    "fr": "énorme"
+  },
+  {
+    "id": 257,
+    "en": "ensure",
+    "tr": "sağlamak / garanti etmek",
+    "es": "asegurar",
+    "de": "sicherstellen",
+    "fr": "assurer"
+  },
+  {
+    "id": 258,
+    "en": "entail",
+    "tr": "gerektirmek",
+    "es": "implicar",
+    "de": "mit sich bringen",
+    "fr": "entraîner"
+  },
+  {
+    "id": 259,
+    "en": "entire",
+    "tr": "tüm / bütün",
+    "es": "completo",
+    "de": "gesamte",
+    "fr": "entier"
+  },
+  {
+    "id": 260,
+    "en": "entity",
+    "tr": "varlık",
+    "es": "entidad",
+    "de": "juristische Person",
+    "fr": "entité"
+  },
+  {
+    "id": 261,
+    "en": "equivalent",
+    "tr": "eşdeğer",
+    "es": "equivalente",
+    "de": "Äquivalent",
+    "fr": "équivalent"
+  },
+  {
+    "id": 262,
+    "en": "establish",
+    "tr": "kurmak / oluşturmak",
+    "es": "establecer",
+    "de": "gründen",
+    "fr": "établir"
+  },
+  {
+    "id": 263,
+    "en": "estimate",
+    "tr": "tahmin etmek",
+    "es": "estimar",
+    "de": "schätzen",
+    "fr": "estimation"
+  },
+  {
+    "id": 264,
+    "en": "evaluate",
+    "tr": "değerlendirmek",
+    "es": "evaluar",
+    "de": "auswerten",
+    "fr": "évaluer"
+  },
+  {
+    "id": 265,
+    "en": "evidence",
+    "tr": "kanıt",
+    "es": "evidencia",
+    "de": "Beweis",
+    "fr": "preuve"
+  },
+  {
+    "id": 266,
+    "en": "evolution",
+    "tr": "evrim",
+    "es": "evolución",
+    "de": "Evolution",
+    "fr": "évolution"
+  },
+  {
+    "id": 267,
+    "en": "exceed",
+    "tr": "aşmak",
+    "es": "superar",
+    "de": "überschreiten",
+    "fr": "dépasser"
+  },
+  {
+    "id": 268,
+    "en": "exclude",
+    "tr": "hariç tutmak",
+    "es": "excluir",
+    "de": "ausschließen",
+    "fr": "exclure"
+  },
+  {
+    "id": 269,
+    "en": "expand",
+    "tr": "genişletmek",
+    "es": "expandir",
+    "de": "expandieren",
+    "fr": "développer"
+  },
+  {
+    "id": 270,
+    "en": "expect",
+    "tr": "beklemek",
+    "es": "esperar",
+    "de": "erwarten",
+    "fr": "attendre"
+  },
+  {
+    "id": 271,
+    "en": "explicit",
+    "tr": "açık / net",
+    "es": "explícito",
+    "de": "explizit",
+    "fr": "explicite"
+  },
+  {
+    "id": 272,
+    "en": "exploit",
+    "tr": "kullanmak",
+    "es": "explotar",
+    "de": "ausbeuten",
+    "fr": "exploiter"
+  },
+  {
+    "id": 273,
+    "en": "expose",
+    "tr": "maruz bırakmak",
+    "es": "exponer",
+    "de": "exponieren",
+    "fr": "exposer"
+  },
+  {
+    "id": 274,
+    "en": "external",
+    "tr": "dışsal",
+    "es": "externo",
+    "de": "extern",
+    "fr": "externe"
+  },
+  {
+    "id": 275,
+    "en": "extract",
+    "tr": "çıkarmak",
+    "es": "extracto",
+    "de": "Extrakt",
+    "fr": "extrait"
+  },
+  {
+    "id": 276,
+    "en": "facilitate",
+    "tr": "kolaylaştırmak",
+    "es": "facilitar",
+    "de": "erleichtern",
+    "fr": "faciliter"
+  },
+  {
+    "id": 277,
+    "en": "factor",
+    "tr": "etken / faktör",
+    "es": "factor",
+    "de": "Faktor",
+    "fr": "facteur"
+  },
+  {
+    "id": 278,
+    "en": "feature",
+    "tr": "özellik",
+    "es": "característica",
+    "de": "Besonderheit",
+    "fr": "fonctionnalité"
+  },
+  {
+    "id": 279,
+    "en": "federal",
+    "tr": "federal",
+    "es": "federal",
+    "de": "föderal",
+    "fr": "fédéral"
+  },
+  {
+    "id": 280,
+    "en": "feedback",
+    "tr": "geri bildirim",
+    "es": "comentario",
+    "de": "Rückmeldung",
+    "fr": "retour"
+  },
+  {
+    "id": 281,
+    "en": "feasible",
+    "tr": "uygulanabilir",
+    "es": "factible",
+    "de": "machbar",
+    "fr": "possible"
+  },
+  {
+    "id": 282,
+    "en": "finance",
+    "tr": "finans / para yönetimi",
+    "es": "finanzas",
+    "de": "Finanzen",
+    "fr": "finance"
+  },
+  {
+    "id": 283,
+    "en": "focus",
+    "tr": "odaklanmak",
+    "es": "enfocar",
+    "de": "Fokus",
+    "fr": "se concentrer"
+  },
+  {
+    "id": 284,
+    "en": "format",
+    "tr": "biçim",
+    "es": "formato",
+    "de": "Format",
+    "fr": "format"
+  },
+  {
+    "id": 285,
+    "en": "formulate",
+    "tr": "oluşturmak / formüle etmek",
+    "es": "formular",
+    "de": "formulieren",
+    "fr": "formuler"
+  },
+  {
+    "id": 286,
+    "en": "foundation",
+    "tr": "temel / vakıf",
+    "es": "base",
+    "de": "Stiftung",
+    "fr": "fondation"
+  },
+  {
+    "id": 287,
+    "en": "framework",
+    "tr": "çerçeve",
+    "es": "estructura",
+    "de": "Rahmen",
+    "fr": "cadre"
+  },
+  {
+    "id": 288,
+    "en": "function",
+    "tr": "işlev",
+    "es": "función",
+    "de": "Funktion",
+    "fr": "fonction"
+  },
+  {
+    "id": 289,
+    "en": "fundamental",
+    "tr": "temel",
+    "es": "fundamental",
+    "de": "grundlegend",
+    "fr": "fondamental"
+  },
+  {
+    "id": 290,
+    "en": "generate",
+    "tr": "üretmek",
+    "es": "generar",
+    "de": "erzeugen",
+    "fr": "générer"
+  },
+  {
+    "id": 291,
+    "en": "global",
+    "tr": "küresel",
+    "es": "global",
+    "de": "global",
+    "fr": "mondial"
+  },
+  {
+    "id": 292,
+    "en": "goal",
+    "tr": "hedef",
+    "es": "meta",
+    "de": "Ziel",
+    "fr": "but"
+  },
+  {
+    "id": 293,
+    "en": "gradual",
+    "tr": "kademeli / yavaş",
+    "es": "gradual",
+    "de": "allmählich",
+    "fr": "graduel"
+  },
+  {
+    "id": 294,
+    "en": "guideline",
+    "tr": "yönerge",
+    "es": "pauta",
+    "de": "Richtlinie",
+    "fr": "ligne directrice"
+  },
+  {
+    "id": 295,
+    "en": "highlight",
+    "tr": "vurgulamak",
+    "es": "destacar",
+    "de": "hervorheben",
+    "fr": "souligner"
+  },
+  {
+    "id": 296,
+    "en": "hypothesis",
+    "tr": "hipotez",
+    "es": "hipótesis",
+    "de": "Hypothese",
+    "fr": "hypothèse"
+  },
+  {
+    "id": 297,
+    "en": "identify",
+    "tr": "tanımlamak / belirlemek",
+    "es": "identificar",
+    "de": "identifizieren",
+    "fr": "identifier"
+  },
+  {
+    "id": 298,
+    "en": "ignore",
+    "tr": "görmezden gelmek",
+    "es": "ignorar",
+    "de": "ignorieren",
+    "fr": "ignorer"
+  },
+  {
+    "id": 299,
+    "en": "illustrate",
+    "tr": "örneklemek / göstermek",
+    "es": "ilustrar",
+    "de": "veranschaulichen",
+    "fr": "illustrer"
+  },
+  {
+    "id": 300,
+    "en": "constitute",
+    "tr": "oluşturmak",
+    "es": "constituir",
+    "de": "bilden",
+    "fr": "constituer"
+  },
+  {
+    "id": 301,
+    "en": "constrain",
+    "tr": "kısıtlamak",
+    "es": "constreñir",
+    "de": "einschränken",
+    "fr": "contraindre"
+  },
+  {
+    "id": 302,
+    "en": "construct",
+    "tr": "inşa etmek / kurmak",
+    "es": "construir",
+    "de": "Konstrukt",
+    "fr": "construction"
+  },
+  {
+    "id": 303,
+    "en": "consult",
+    "tr": "danışmak",
+    "es": "consultar",
+    "de": "konsultieren",
+    "fr": "consulter"
+  },
+  {
+    "id": 304,
+    "en": "consume",
+    "tr": "tüketmek",
+    "es": "consumir",
+    "de": "verbrauchen",
+    "fr": "consommer"
+  },
+  {
+    "id": 305,
+    "en": "contemporary",
+    "tr": "çağdaş",
+    "es": "contemporáneo",
+    "de": "zeitgenössisch",
+    "fr": "contemporain"
+  },
+  {
+    "id": 306,
+    "en": "context",
+    "tr": "bağlam",
+    "es": "contexto",
+    "de": "Kontext",
+    "fr": "contexte"
+  },
+  {
+    "id": 307,
+    "en": "contradict",
+    "tr": "çelişmek",
+    "es": "contradecir",
+    "de": "widersprechen",
+    "fr": "contredire"
+  },
+  {
+    "id": 308,
+    "en": "contribute",
+    "tr": "katkıda bulunmak",
+    "es": "contribuir",
+    "de": "beitragen",
+    "fr": "contribuer"
+  },
+  {
+    "id": 309,
+    "en": "controversial",
+    "tr": "tartışmalı",
+    "es": "controversial",
+    "de": "umstritten",
+    "fr": "controversé"
+  },
+  {
+    "id": 310,
+    "en": "conventional",
+    "tr": "geleneksel",
+    "es": "convencional",
+    "de": "konventionell",
+    "fr": "conventionnel"
+  },
+  {
+    "id": 311,
+    "en": "convert",
+    "tr": "dönüştürmek",
+    "es": "convertir",
+    "de": "konvertieren",
+    "fr": "convertir"
+  },
+  {
+    "id": 312,
+    "en": "cooperate",
+    "tr": "iş birliği yapmak",
+    "es": "cooperar",
+    "de": "zusammenarbeiten",
+    "fr": "coopérer"
+  },
+  {
+    "id": 313,
+    "en": "coordinate",
+    "tr": "koordine etmek",
+    "es": "coordinar",
+    "de": "koordinieren",
+    "fr": "coordonner"
+  },
+  {
+    "id": 314,
+    "en": "core",
+    "tr": "çekirdek / temel",
+    "es": "centro",
+    "de": "Kern",
+    "fr": "cœur"
+  },
+  {
+    "id": 315,
+    "en": "corporate",
+    "tr": "kurumsal",
+    "es": "corporativo",
+    "de": "Unternehmen",
+    "fr": "entreprise"
+  },
+  {
+    "id": 316,
+    "en": "correspond",
+    "tr": "karşılık gelmek",
+    "es": "corresponder",
+    "de": "entsprechen",
+    "fr": "correspondre"
+  },
+  {
+    "id": 317,
+    "en": "criteria",
+    "tr": "ölçütler",
+    "es": "criterios",
+    "de": "Kriterien",
+    "fr": "critères"
+  },
+  {
+    "id": 318,
+    "en": "crucial",
+    "tr": "kritik / önemli",
+    "es": "crucial",
+    "de": "entscheidend",
+    "fr": "crucial"
+  },
+  {
+    "id": 319,
+    "en": "cumulative",
+    "tr": "birikimli",
+    "es": "acumulativo",
+    "de": "kumulativ",
+    "fr": "cumulatif"
+  },
+  {
+    "id": 320,
+    "en": "compile",
+    "tr": "derlemek",
+    "es": "compilar",
+    "de": "kompilieren",
+    "fr": "compiler"
+  },
+  {
+    "id": 321,
+    "en": "complement",
+    "tr": "tamamlamak",
+    "es": "complementar",
+    "de": "ergänzen",
+    "fr": "complément"
+  },
+  {
+    "id": 322,
+    "en": "comprehensive",
+    "tr": "kapsamlı",
+    "es": "integral",
+    "de": "umfassend",
+    "fr": "complet"
+  },
+  {
+    "id": 323,
+    "en": "comprise",
+    "tr": "içermek",
+    "es": "comprender",
+    "de": "umfassen",
+    "fr": "comprendre"
+  },
+  {
+    "id": 324,
+    "en": "compute",
+    "tr": "hesaplamak",
+    "es": "calcular",
+    "de": "berechnen",
+    "fr": "calculer"
+  },
+  {
+    "id": 325,
+    "en": "conceive",
+    "tr": "tasarlamak",
+    "es": "concebir",
+    "de": "begreifen",
+    "fr": "concevoir"
+  },
+  {
+    "id": 326,
+    "en": "concentrate",
+    "tr": "yoğunlaşmak",
+    "es": "concentrarse",
+    "de": "konzentrieren",
+    "fr": "se concentrer"
+  },
+  {
+    "id": 327,
+    "en": "concept",
+    "tr": "kavram",
+    "es": "concepto",
+    "de": "Konzept",
+    "fr": "concept"
+  },
+  {
+    "id": 328,
+    "en": "conclude",
+    "tr": "sonuçlandırmak",
+    "es": "concluir",
+    "de": "abschließen",
+    "fr": "conclure"
+  },
+  {
+    "id": 329,
+    "en": "concurrent",
+    "tr": "eş zamanlı",
+    "es": "concurrente",
+    "de": "gleichzeitig",
+    "fr": "concurrent"
+  },
+  {
+    "id": 330,
+    "en": "conduct",
+    "tr": "yürütmek",
+    "es": "conducta",
+    "de": "Benehmen",
+    "fr": "conduire"
+  },
+  {
+    "id": 331,
+    "en": "confer",
+    "tr": "sağlamak / danışmak",
+    "es": "conferir",
+    "de": "verleihen",
+    "fr": "conférer"
+  },
+  {
+    "id": 332,
+    "en": "confine",
+    "tr": "sınırlamak",
+    "es": "confinar",
+    "de": "beschränken",
+    "fr": "confiner"
+  },
+  {
+    "id": 333,
+    "en": "confirm",
+    "tr": "doğrulamak",
+    "es": "confirmar",
+    "de": "bestätigen",
+    "fr": "confirmer"
+  },
+  {
+    "id": 334,
+    "en": "conform",
+    "tr": "uymak",
+    "es": "ajustarse",
+    "de": "konform",
+    "fr": "se conformer"
+  },
+  {
+    "id": 335,
+    "en": "consent",
+    "tr": "izin vermek",
+    "es": "consentir",
+    "de": "Zustimmung",
+    "fr": "consentement"
+  },
+  {
+    "id": 336,
+    "en": "consequence",
+    "tr": "sonuç",
+    "es": "consecuencia",
+    "de": "Folge",
+    "fr": "conséquence"
+  },
+  {
+    "id": 337,
+    "en": "considerable",
+    "tr": "kayda değer / önemli",
+    "es": "considerable",
+    "de": "beträchtlich",
+    "fr": "considérable"
+  },
+  {
+    "id": 338,
+    "en": "consistent",
+    "tr": "tutarlı",
+    "es": "coherente",
+    "de": "konsistent",
+    "fr": "cohérent"
+  },
+  {
+    "id": 339,
+    "en": "constant",
+    "tr": "sürekli / sabit",
+    "es": "constante",
+    "de": "Konstante",
+    "fr": "constante"
+  },
+  {
+    "id": 340,
+    "en": "attribute",
+    "tr": "atfetmek",
+    "es": "atributo",
+    "de": "Attribut",
+    "fr": "attribut"
+  },
+  {
+    "id": 341,
+    "en": "beneficial",
+    "tr": "faydalı",
+    "es": "beneficioso",
+    "de": "vorteilhaft",
+    "fr": "avantageux"
+  },
+  {
+    "id": 342,
+    "en": "bias",
+    "tr": "önyargı",
+    "es": "inclinación",
+    "de": "Voreingenommenheit",
+    "fr": "biais"
+  },
+  {
+    "id": 343,
+    "en": "brief",
+    "tr": "kısa / özet",
+    "es": "breve",
+    "de": "knapp",
+    "fr": "bref"
+  },
+  {
+    "id": 344,
+    "en": "capable",
+    "tr": "yetenekli",
+    "es": "capaz",
+    "de": "fähig",
+    "fr": "capable"
+  },
+  {
+    "id": 345,
+    "en": "capacity",
+    "tr": "kapasite",
+    "es": "capacidad",
+    "de": "Kapazität",
+    "fr": "capacité"
+  },
+  {
+    "id": 346,
+    "en": "cease",
+    "tr": "durdurmak / sona ermek",
+    "es": "cesar",
+    "de": "aufhören",
+    "fr": "cesser"
+  },
+  {
+    "id": 347,
+    "en": "channel",
+    "tr": "kanal / yol",
+    "es": "canal",
+    "de": "Kanal",
+    "fr": "canal"
+  },
+  {
+    "id": 348,
+    "en": "circumstance",
+    "tr": "durum / koşul",
+    "es": "circunstancia",
+    "de": "Umstand",
+    "fr": "circonstance"
+  },
+  {
+    "id": 349,
+    "en": "cite",
+    "tr": "alıntı yapmak",
+    "es": "citar",
+    "de": "zitieren",
+    "fr": "citer"
+  },
+  {
+    "id": 350,
+    "en": "coherent",
+    "tr": "tutarlı",
+    "es": "coherente",
+    "de": "kohärent",
+    "fr": "cohérent"
+  },
+  {
+    "id": 351,
+    "en": "coincide",
+    "tr": "çakışmak",
+    "es": "coincidir",
+    "de": "übereinstimmen",
+    "fr": "coïncider"
+  },
+  {
+    "id": 352,
+    "en": "collapse",
+    "tr": "çöküş / çökmek",
+    "es": "colapsar",
+    "de": "Zusammenbruch",
+    "fr": "effondrement"
+  },
+  {
+    "id": 353,
+    "en": "collective",
+    "tr": "toplu / ortak",
+    "es": "colectivo",
+    "de": "kollektiv",
+    "fr": "collectif"
+  },
+  {
+    "id": 354,
+    "en": "combine",
+    "tr": "birleştirmek",
+    "es": "combinar",
+    "de": "kombinieren",
+    "fr": "combiner"
+  },
+  {
+    "id": 355,
+    "en": "comment",
+    "tr": "yorum yapmak",
+    "es": "comentario",
+    "de": "Kommentar",
+    "fr": "commentaire"
+  },
+  {
+    "id": 356,
+    "en": "commit",
+    "tr": "işlemek / adamak",
+    "es": "comprometerse",
+    "de": "begehen",
+    "fr": "commettre"
+  },
+  {
+    "id": 357,
+    "en": "communicate",
+    "tr": "iletişim kurmak",
+    "es": "comunicar",
+    "de": "kommunizieren",
+    "fr": "communiquer"
+  },
+  {
+    "id": 358,
+    "en": "compatible",
+    "tr": "uyumlu",
+    "es": "compatible",
+    "de": "kompatibel",
+    "fr": "compatible"
+  },
+  {
+    "id": 359,
+    "en": "compensate",
+    "tr": "telafi etmek",
+    "es": "compensar",
+    "de": "kompensieren",
+    "fr": "compenser"
+  },
+  {
+    "id": 360,
+    "en": "withdraw",
+    "tr": "geri çekmek",
+    "es": "retirar",
+    "de": "zurückziehen",
+    "fr": "retirer"
+  },
+  {
+    "id": 361,
+    "en": "within",
+    "tr": "içinde",
+    "es": "dentro",
+    "de": "innerhalb",
+    "fr": "dans"
+  },
+  {
+    "id": 362,
+    "en": "without",
+    "tr": "olmadan",
+    "es": "sin",
+    "de": "ohne",
+    "fr": "sans"
+  },
+  {
+    "id": 363,
+    "en": "yield",
+    "tr": "vermek / sağlamak",
+    "es": "producir",
+    "de": "Ertrag",
+    "fr": "rendement"
+  },
+  {
+    "id": 364,
+    "en": "abundant",
+    "tr": "bol",
+    "es": "abundante",
+    "de": "reichlich",
+    "fr": "abondant"
+  },
+  {
+    "id": 365,
+    "en": "acquire",
+    "tr": "edinmek",
+    "es": "adquirir",
+    "de": "erwerben",
+    "fr": "acquérir"
+  },
+  {
+    "id": 366,
+    "en": "adequate",
+    "tr": "yeterli",
+    "es": "adecuado",
+    "de": "angemessen",
+    "fr": "adéquat"
+  },
+  {
+    "id": 367,
+    "en": "adverse",
+    "tr": "olumsuz",
+    "es": "adverso",
+    "de": "nachteilig",
+    "fr": "négatif"
+  },
+  {
+    "id": 368,
+    "en": "aggregate",
+    "tr": "toplam",
+    "es": "agregar",
+    "de": "Aggregat",
+    "fr": "agrégat"
+  },
+  {
+    "id": 369,
+    "en": "allocate",
+    "tr": "tahsis etmek",
+    "es": "asignar",
+    "de": "zuordnen",
+    "fr": "allouer"
+  },
+  {
+    "id": 370,
+    "en": "alternative",
+    "tr": "alternatif",
+    "es": "alternativa",
+    "de": "Alternative",
+    "fr": "alternative"
+  },
+  {
+    "id": 371,
+    "en": "apparent",
+    "tr": "açık / belirgin",
+    "es": "aparente",
+    "de": "ersichtlich",
+    "fr": "apparent"
+  },
+  {
+    "id": 372,
+    "en": "approximate",
+    "tr": "yaklaşık",
+    "es": "aproximado",
+    "de": "ungefähr",
+    "fr": "approximatif"
+  },
+  {
+    "id": 373,
+    "en": "arbitrary",
+    "tr": "rastgele / keyfi",
+    "es": "arbitrario",
+    "de": "willkürlich",
+    "fr": "arbitraire"
+  },
+  {
+    "id": 374,
+    "en": "artificial",
+    "tr": "yapay",
+    "es": "artificial",
+    "de": "künstlich",
+    "fr": "artificiel"
+  },
+  {
+    "id": 375,
+    "en": "assess",
+    "tr": "değerlendirmek",
+    "es": "evaluar",
+    "de": "bewerten",
+    "fr": "évaluer"
+  },
+  {
+    "id": 376,
+    "en": "assign",
+    "tr": "atamak",
+    "es": "asignar",
+    "de": "zuordnen",
+    "fr": "attribuer"
+  },
+  {
+    "id": 377,
+    "en": "assume",
+    "tr": "varsaymak",
+    "es": "asumir",
+    "de": "annehmen",
+    "fr": "supposer"
+  },
+  {
+    "id": 378,
+    "en": "attach",
+    "tr": "eklemek / bağlamak",
+    "es": "adjuntar",
+    "de": "befestigen",
+    "fr": "attacher"
+  },
+  {
+    "id": 379,
+    "en": "attain",
+    "tr": "elde etmek",
+    "es": "alcanzar",
+    "de": "erreichen",
+    "fr": "atteindre"
+  },
+  {
+    "id": 380,
+    "en": "undertake",
+    "tr": "üstlenmek",
+    "es": "emprender",
+    "de": "unternehmen",
+    "fr": "entreprendre"
+  },
+  {
+    "id": 381,
+    "en": "unify",
+    "tr": "birleştirmek",
+    "es": "unificar",
+    "de": "vereinheitlichen",
+    "fr": "unifier"
+  },
+  {
+    "id": 382,
+    "en": "unique",
+    "tr": "benzersiz",
+    "es": "único",
+    "de": "einzigartig",
+    "fr": "unique"
+  },
+  {
+    "id": 383,
+    "en": "universal",
+    "tr": "evrensel",
+    "es": "universal",
+    "de": "Universal-",
+    "fr": "universel"
+  },
+  {
+    "id": 384,
+    "en": "unprecedented",
+    "tr": "eşi görülmemiş",
+    "es": "sin precedentes",
+    "de": "beispiellos",
+    "fr": "sans précédent"
+  },
+  {
+    "id": 385,
+    "en": "update",
+    "tr": "güncellemek",
+    "es": "actualizar",
+    "de": "aktualisieren",
+    "fr": "mise à jour"
+  },
+  {
+    "id": 386,
+    "en": "useful",
+    "tr": "faydalı",
+    "es": "útil",
+    "de": "nützlich",
+    "fr": "utile"
+  },
+  {
+    "id": 387,
+    "en": "utilize",
+    "tr": "kullanmak",
+    "es": "utilizar",
+    "de": "nutzen",
+    "fr": "utiliser"
+  },
+  {
+    "id": 388,
+    "en": "valid",
+    "tr": "geçerli",
+    "es": "válido",
+    "de": "gültig",
+    "fr": "valide"
+  },
+  {
+    "id": 389,
+    "en": "value",
+    "tr": "değer",
+    "es": "valor",
+    "de": "Wert",
+    "fr": "valeur"
+  },
+  {
+    "id": 390,
+    "en": "variety",
+    "tr": "çeşitlilik",
+    "es": "variedad",
+    "de": "Vielfalt",
+    "fr": "variété"
+  },
+  {
+    "id": 391,
+    "en": "verify",
+    "tr": "doğrulamak",
+    "es": "verificar",
+    "de": "verifizieren",
+    "fr": "vérifier"
+  },
+  {
+    "id": 392,
+    "en": "version",
+    "tr": "versiyon",
+    "es": "versión",
+    "de": "Version",
+    "fr": "version"
+  },
+  {
+    "id": 393,
+    "en": "viable",
+    "tr": "uygulanabilir",
+    "es": "viable",
+    "de": "lebensfähig",
+    "fr": "viable"
+  },
+  {
+    "id": 394,
+    "en": "view",
+    "tr": "görüş / bakış açısı",
+    "es": "vista",
+    "de": "Sicht",
+    "fr": "voir"
+  },
+  {
+    "id": 395,
+    "en": "virtually",
+    "tr": "neredeyse",
+    "es": "prácticamente",
+    "de": "praktisch",
+    "fr": "pratiquement"
+  },
+  {
+    "id": 396,
+    "en": "visual",
+    "tr": "görsel",
+    "es": "visual",
+    "de": "visuell",
+    "fr": "visuel"
+  },
+  {
+    "id": 397,
+    "en": "vital",
+    "tr": "hayati / önemli",
+    "es": "vital",
+    "de": "lebenswichtig",
+    "fr": "vital"
+  },
+  {
+    "id": 398,
+    "en": "voluntary",
+    "tr": "gönüllü",
+    "es": "voluntario",
+    "de": "freiwillig",
+    "fr": "volontaire"
+  },
+  {
+    "id": 399,
+    "en": "widespread",
+    "tr": "yaygın",
+    "es": "generalizado",
+    "de": "weit verbreitet",
+    "fr": "répandu"
+  },
+  {
+    "id": 400,
+    "en": "structure",
+    "tr": "yapı",
+    "es": "estructura",
+    "de": "Struktur",
+    "fr": "structure"
+  },
+  {
+    "id": 401,
+    "en": "submit",
+    "tr": "sunmak / teslim etmek",
+    "es": "entregar",
+    "de": "einreichen",
+    "fr": "soumettre"
+  },
+  {
+    "id": 402,
+    "en": "subsequent",
+    "tr": "sonraki",
+    "es": "posterior",
+    "de": "anschließend",
+    "fr": "ultérieur"
+  },
+  {
+    "id": 403,
+    "en": "sufficient",
+    "tr": "yeterli",
+    "es": "suficiente",
+    "de": "ausreichend",
+    "fr": "suffisant"
+  },
+  {
+    "id": 404,
+    "en": "suggest",
+    "tr": "önermek",
+    "es": "sugerir",
+    "de": "vorschlagen",
+    "fr": "suggérer"
+  },
+  {
+    "id": 405,
+    "en": "summary",
+    "tr": "özet",
+    "es": "resumen",
+    "de": "Zusammenfassung",
+    "fr": "résumé"
+  },
+  {
+    "id": 406,
+    "en": "supply",
+    "tr": "sağlamak / tedarik",
+    "es": "suministrar",
+    "de": "liefern",
+    "fr": "fournir"
+  },
+  {
+    "id": 407,
+    "en": "support",
+    "tr": "desteklemek",
+    "es": "apoyo",
+    "de": "Unterstützung",
+    "fr": "soutien"
+  },
+  {
+    "id": 408,
+    "en": "survey",
+    "tr": "anket / inceleme",
+    "es": "encuesta",
+    "de": "Umfrage",
+    "fr": "enquête"
+  },
+  {
+    "id": 409,
+    "en": "sustain",
+    "tr": "sürdürmek",
+    "es": "sostener",
+    "de": "aufrechterhalten",
+    "fr": "soutenir"
+  },
+  {
+    "id": 410,
+    "en": "symbol",
+    "tr": "sembol",
+    "es": "símbolo",
+    "de": "Symbol",
+    "fr": "symbole"
+  },
+  {
+    "id": 411,
+    "en": "target",
+    "tr": "hedef",
+    "es": "objetivo",
+    "de": "Ziel",
+    "fr": "cible"
+  },
+  {
+    "id": 412,
+    "en": "tend",
+    "tr": "eğiliminde olmak",
+    "es": "tender",
+    "de": "neigen",
+    "fr": "tendre"
+  },
+  {
+    "id": 413,
+    "en": "theory",
+    "tr": "teori",
+    "es": "teoría",
+    "de": "Theorie",
+    "fr": "théorie"
+  },
+  {
+    "id": 414,
+    "en": "topic",
+    "tr": "konu",
+    "es": "tema",
+    "de": "Thema",
+    "fr": "sujet"
+  },
+  {
+    "id": 415,
+    "en": "transfer",
+    "tr": "aktarmak",
+    "es": "transferir",
+    "de": "überweisen",
+    "fr": "transfert"
+  },
+  {
+    "id": 416,
+    "en": "transform",
+    "tr": "dönüştürmek",
+    "es": "transformar",
+    "de": "verwandeln",
+    "fr": "transformer"
+  },
+  {
+    "id": 417,
+    "en": "trend",
+    "tr": "eğilim",
+    "es": "tendencia",
+    "de": "Trend",
+    "fr": "s'orienter"
+  },
+  {
+    "id": 418,
+    "en": "ultimate",
+    "tr": "nihai",
+    "es": "último",
+    "de": "ultimativ",
+    "fr": "ultime"
+  },
+  {
+    "id": 419,
+    "en": "undergo",
+    "tr": "geçirmek / yaşamak",
+    "es": "someterse",
+    "de": "unterziehen",
+    "fr": "subir"
+  },
+  {
+    "id": 420,
+    "en": "distort",
+    "tr": "çarpıtmak",
+    "es": "distorsionar",
+    "de": "verzerren",
+    "fr": "fausser"
+  },
+  {
+    "id": 421,
+    "en": "distribute",
+    "tr": "dağıtmak",
+    "es": "distribuir",
+    "de": "verteilen",
+    "fr": "distribuer"
+  },
+  {
+    "id": 422,
+    "en": "diverse",
+    "tr": "çeşitli",
+    "es": "diverso",
+    "de": "vielfältig",
+    "fr": "divers"
+  },
+  {
+    "id": 423,
+    "en": "domestic",
+    "tr": "yerli / iç",
+    "es": "doméstico",
+    "de": "inländisch",
+    "fr": "domestique"
+  },
+  {
+    "id": 424,
+    "en": "duration",
+    "tr": "süre",
+    "es": "duración",
+    "de": "Dauer",
+    "fr": "durée"
+  },
+  {
+    "id": 425,
+    "en": "dynamic",
+    "tr": "dinamik",
+    "es": "dinámica",
+    "de": "dynamisch",
+    "fr": "dynamique"
+  },
+  {
+    "id": 426,
+    "en": "economical",
+    "tr": "ekonomik",
+    "es": "económico",
+    "de": "wirtschaftlich",
+    "fr": "économique"
+  },
+  {
+    "id": 427,
+    "en": "elaborate",
+    "tr": "ayrıntılı",
+    "es": "elaborar",
+    "de": "durchdacht",
+    "fr": "élaborer"
+  },
+  {
+    "id": 428,
+    "en": "eliminate",
+    "tr": "ortadan kaldırmak",
+    "es": "eliminar",
+    "de": "beseitigen",
+    "fr": "éliminer"
+  },
+  {
+    "id": 429,
+    "en": "emphasis",
+    "tr": "vurgu",
+    "es": "énfasis",
+    "de": "Schwerpunkt",
+    "fr": "accent"
+  },
+  {
+    "id": 430,
+    "en": "empirical",
+    "tr": "deneysel",
+    "es": "empírico",
+    "de": "empirisch",
+    "fr": "empirique"
+  },
+  {
+    "id": 431,
+    "en": "encounter",
+    "tr": "karşılaşmak",
+    "es": "encontrar",
+    "de": "begegnen",
+    "fr": "rencontre"
+  },
+  {
+    "id": 432,
+    "en": "enormous",
+    "tr": "çok büyük",
+    "es": "enorme",
+    "de": "enorm",
+    "fr": "énorme"
+  },
+  {
+    "id": 433,
+    "en": "ensure",
+    "tr": "garanti etmek",
+    "es": "asegurar",
+    "de": "sicherstellen",
+    "fr": "assurer"
+  },
+  {
+    "id": 434,
+    "en": "entity",
+    "tr": "varlık",
+    "es": "entidad",
+    "de": "juristische Person",
+    "fr": "entité"
+  },
+  {
+    "id": 435,
+    "en": "equivalent",
+    "tr": "eşdeğer",
+    "es": "equivalente",
+    "de": "Äquivalent",
+    "fr": "équivalent"
+  },
+  {
+    "id": 436,
+    "en": "erode",
+    "tr": "aşındırmak",
+    "es": "erosionar",
+    "de": "erodieren",
+    "fr": "éroder"
+  },
+  {
+    "id": 437,
+    "en": "estimation",
+    "tr": "tahmin",
+    "es": "estimación",
+    "de": "Schätzung",
+    "fr": "estimation"
+  },
+  {
+    "id": 438,
+    "en": "ethical",
+    "tr": "etik",
+    "es": "ético",
+    "de": "ethisch",
+    "fr": "éthique"
+  },
+  {
+    "id": 439,
+    "en": "evolve",
+    "tr": "evrimleşmek",
+    "es": "evolucionar",
+    "de": "evolve",
+    "fr": "évoluer"
+  },
+  {
+    "id": 440,
+    "en": "conventional",
+    "tr": "geleneksel",
+    "es": "convencional",
+    "de": "konventionell",
+    "fr": "conventionnel"
+  },
+  {
+    "id": 441,
+    "en": "convert",
+    "tr": "dönüştürmek",
+    "es": "convertir",
+    "de": "konvertieren",
+    "fr": "convertir"
+  },
+  {
+    "id": 442,
+    "en": "cooperate",
+    "tr": "iş birliği yapmak",
+    "es": "cooperar",
+    "de": "zusammenarbeiten",
+    "fr": "coopérer"
+  },
+  {
+    "id": 443,
+    "en": "core",
+    "tr": "çekirdek / temel",
+    "es": "centro",
+    "de": "Kern",
+    "fr": "cœur"
+  },
+  {
+    "id": 444,
+    "en": "correspond",
+    "tr": "karşılık gelmek",
+    "es": "corresponder",
+    "de": "entsprechen",
+    "fr": "correspondre"
+  },
+  {
+    "id": 445,
+    "en": "criterion",
+    "tr": "ölçüt",
+    "es": "criterio",
+    "de": "Kriterium",
+    "fr": "critère"
+  },
+  {
+    "id": 446,
+    "en": "crucial",
+    "tr": "kritik",
+    "es": "crucial",
+    "de": "entscheidend",
+    "fr": "crucial"
+  },
+  {
+    "id": 447,
+    "en": "cumulative",
+    "tr": "birikimli",
+    "es": "acumulativo",
+    "de": "kumulativ",
+    "fr": "cumulatif"
+  },
+  {
+    "id": 448,
+    "en": "currency",
+    "tr": "para birimi",
+    "es": "divisa",
+    "de": "Währung",
+    "fr": "devise"
+  },
+  {
+    "id": 449,
+    "en": "debate",
+    "tr": "tartışma",
+    "es": "debate",
+    "de": "Debatte",
+    "fr": "débat"
+  },
+  {
+    "id": 450,
+    "en": "deduce",
+    "tr": "sonuç çıkarmak",
+    "es": "deducir",
+    "de": "ableiten",
+    "fr": "déduire"
+  },
+  {
+    "id": 451,
+    "en": "deficiency",
+    "tr": "eksiklik",
+    "es": "deficiencia",
+    "de": "Mangel",
+    "fr": "carence"
+  },
+  {
+    "id": 452,
+    "en": "derive",
+    "tr": "elde etmek",
+    "es": "derivar",
+    "de": "ableiten",
+    "fr": "dériver"
+  },
+  {
+    "id": 453,
+    "en": "designate",
+    "tr": "belirlemek",
+    "es": "designado",
+    "de": "benennen",
+    "fr": "désigner"
+  },
+  {
+    "id": 454,
+    "en": "detect",
+    "tr": "tespit etmek",
+    "es": "detectar",
+    "de": "erkennen",
+    "fr": "détecter"
+  },
+  {
+    "id": 455,
+    "en": "deviate",
+    "tr": "sapmak",
+    "es": "desviarse",
+    "de": "abweichen",
+    "fr": "dévier"
+  },
+  {
+    "id": 456,
+    "en": "diminish",
+    "tr": "azalmak",
+    "es": "disminuir",
+    "de": "verringern",
+    "fr": "diminuer"
+  },
+  {
+    "id": 457,
+    "en": "displace",
+    "tr": "yerinden etmek",
+    "es": "desplazar",
+    "de": "verdrängen",
+    "fr": "déplacer"
+  },
+  {
+    "id": 458,
+    "en": "dispose",
+    "tr": "elden çıkarmak",
+    "es": "disponer",
+    "de": "entsorgen",
+    "fr": "disposer"
+  },
+  {
+    "id": 459,
+    "en": "distinct",
+    "tr": "belirgin",
+    "es": "distinto",
+    "de": "unterscheidbar",
+    "fr": "distinct"
+  },
+  {
+    "id": 460,
+    "en": "complement",
+    "tr": "tamamlamak",
+    "es": "complementar",
+    "de": "ergänzen",
+    "fr": "complément"
+  },
+  {
+    "id": 461,
+    "en": "comply",
+    "tr": "uymak",
+    "es": "cumplir",
+    "de": "einhalten",
+    "fr": "se conformer"
+  },
+  {
+    "id": 462,
+    "en": "comprehensive",
+    "tr": "kapsamlı",
+    "es": "integral",
+    "de": "umfassend",
+    "fr": "complet"
+  },
+  {
+    "id": 463,
+    "en": "compulsory",
+    "tr": "zorunlu",
+    "es": "obligatorio",
+    "de": "obligatorisch",
+    "fr": "obligatoire"
+  },
+  {
+    "id": 464,
+    "en": "conceive",
+    "tr": "tasarlamak",
+    "es": "concebir",
+    "de": "begreifen",
+    "fr": "concevoir"
+  },
+  {
+    "id": 465,
+    "en": "concentrate",
+    "tr": "yoğunlaşmak",
+    "es": "concentrarse",
+    "de": "konzentrieren",
+    "fr": "se concentrer"
+  },
+  {
+    "id": 466,
+    "en": "confer",
+    "tr": "sağlamak / görüşmek",
+    "es": "conferir",
+    "de": "verleihen",
+    "fr": "conférer"
+  },
+  {
+    "id": 467,
+    "en": "confine",
+    "tr": "sınırlamak",
+    "es": "confinar",
+    "de": "beschränken",
+    "fr": "confiner"
+  },
+  {
+    "id": 468,
+    "en": "conform",
+    "tr": "uymak",
+    "es": "ajustarse",
+    "de": "konform",
+    "fr": "se conformer"
+  },
+  {
+    "id": 469,
+    "en": "consensus",
+    "tr": "fikir birliği",
+    "es": "consenso",
+    "de": "Konsens",
+    "fr": "consensus"
+  },
+  {
+    "id": 470,
+    "en": "considerable",
+    "tr": "önemli / büyük",
+    "es": "considerable",
+    "de": "beträchtlich",
+    "fr": "considérable"
+  },
+  {
+    "id": 471,
+    "en": "consistent",
+    "tr": "tutarlı",
+    "es": "coherente",
+    "de": "konsistent",
+    "fr": "cohérent"
+  },
+  {
+    "id": 472,
+    "en": "constitute",
+    "tr": "oluşturmak",
+    "es": "constituir",
+    "de": "bilden",
+    "fr": "constituer"
+  },
+  {
+    "id": 473,
+    "en": "constraint",
+    "tr": "kısıtlama",
+    "es": "restricción",
+    "de": "Zwang",
+    "fr": "contrainte"
+  },
+  {
+    "id": 474,
+    "en": "consult",
+    "tr": "danışmak",
+    "es": "consultar",
+    "de": "konsultieren",
+    "fr": "consulter"
+  },
+  {
+    "id": 475,
+    "en": "consume",
+    "tr": "tüketmek",
+    "es": "consumir",
+    "de": "verbrauchen",
+    "fr": "consommer"
+  },
+  {
+    "id": 476,
+    "en": "contemporary",
+    "tr": "çağdaş",
+    "es": "contemporáneo",
+    "de": "zeitgenössisch",
+    "fr": "contemporain"
+  },
+  {
+    "id": 477,
+    "en": "context",
+    "tr": "bağlam",
+    "es": "contexto",
+    "de": "Kontext",
+    "fr": "contexte"
+  },
+  {
+    "id": 478,
+    "en": "contradict",
+    "tr": "çelişmek",
+    "es": "contradecir",
+    "de": "widersprechen",
+    "fr": "contredire"
+  },
+  {
+    "id": 479,
+    "en": "controversial",
+    "tr": "tartışmalı",
+    "es": "controversial",
+    "de": "umstritten",
+    "fr": "controversé"
+  },
+  {
+    "id": 480,
+    "en": "arise",
+    "tr": "ortaya çıkmak",
+    "es": "surgir",
+    "de": "entstehen",
+    "fr": "surgir"
+  },
+  {
+    "id": 481,
+    "en": "aspect",
+    "tr": "yön / boyut",
+    "es": "aspecto",
+    "de": "Aspekt",
+    "fr": "aspect"
+  },
+  {
+    "id": 482,
+    "en": "assemble",
+    "tr": "bir araya getirmek",
+    "es": "armar",
+    "de": "montieren",
+    "fr": "assembler"
+  },
+  {
+    "id": 483,
+    "en": "assumption",
+    "tr": "varsayım",
+    "es": "suposición",
+    "de": "Annahme",
+    "fr": "hypothèse"
+  },
+  {
+    "id": 484,
+    "en": "attach",
+    "tr": "bağlamak",
+    "es": "adjuntar",
+    "de": "befestigen",
+    "fr": "attacher"
+  },
+  {
+    "id": 485,
+    "en": "attainable",
+    "tr": "ulaşılabilir",
+    "es": "alcanzable",
+    "de": "erreichbar",
+    "fr": "réalisable"
+  },
+  {
+    "id": 486,
+    "en": "attribute",
+    "tr": "atfetmek",
+    "es": "atributo",
+    "de": "Attribut",
+    "fr": "attribut"
+  },
+  {
+    "id": 487,
+    "en": "awareness",
+    "tr": "farkındalık",
+    "es": "conciencia",
+    "de": "Bewusstsein",
+    "fr": "conscience"
+  },
+  {
+    "id": 488,
+    "en": "barrier",
+    "tr": "engel",
+    "es": "barrera",
+    "de": "Barriere",
+    "fr": "barrière"
+  },
+  {
+    "id": 489,
+    "en": "bias",
+    "tr": "önyargı",
+    "es": "inclinación",
+    "de": "Voreingenommenheit",
+    "fr": "biais"
+  },
+  {
+    "id": 490,
+    "en": "capability",
+    "tr": "kapasite",
+    "es": "capacidad",
+    "de": "Fähigkeit",
+    "fr": "capacité"
+  },
+  {
+    "id": 491,
+    "en": "capacity",
+    "tr": "kapasite",
+    "es": "capacidad",
+    "de": "Kapazität",
+    "fr": "capacité"
+  },
+  {
+    "id": 492,
+    "en": "cease",
+    "tr": "sona ermek",
+    "es": "cesar",
+    "de": "aufhören",
+    "fr": "cesser"
+  },
+  {
+    "id": 493,
+    "en": "circumstance",
+    "tr": "durum / koşul",
+    "es": "circunstancia",
+    "de": "Umstand",
+    "fr": "circonstance"
+  },
+  {
+    "id": 494,
+    "en": "coherent",
+    "tr": "tutarlı",
+    "es": "coherente",
+    "de": "kohärent",
+    "fr": "cohérent"
+  },
+  {
+    "id": 495,
+    "en": "coincide",
+    "tr": "çakışmak",
+    "es": "coincidir",
+    "de": "übereinstimmen",
+    "fr": "coïncider"
+  },
+  {
+    "id": 496,
+    "en": "collapse",
+    "tr": "çökmek",
+    "es": "colapsar",
+    "de": "Zusammenbruch",
+    "fr": "effondrement"
+  },
+  {
+    "id": 497,
+    "en": "commit",
+    "tr": "adamak / işlemek",
+    "es": "comprometerse",
+    "de": "begehen",
+    "fr": "commettre"
+  },
+  {
+    "id": 498,
+    "en": "compatible",
+    "tr": "uyumlu",
+    "es": "compatible",
+    "de": "kompatibel",
+    "fr": "compatible"
+  },
+  {
+    "id": 499,
+    "en": "compile",
+    "tr": "derlemek",
+    "es": "compilar",
+    "de": "kompilieren",
+    "fr": "compiler"
+  },
+  {
+    "id": 500,
+    "en": "abandon",
+    "tr": "terk etmek",
+    "es": "abandonar",
+    "de": "aufgeben",
+    "fr": "abandonner"
+  },
+  {
+    "id": 501,
+    "en": "abolish",
+    "tr": "kaldırmak (kanun vb.)",
+    "es": "abolir",
+    "de": "abschaffen",
+    "fr": "abolir"
+  },
+  {
+    "id": 502,
+    "en": "absorb",
+    "tr": "emmek / içine almak",
+    "es": "absorber",
+    "de": "absorbieren",
+    "fr": "absorber"
+  },
+  {
+    "id": 503,
+    "en": "accelerate",
+    "tr": "hızlandırmak",
+    "es": "acelerar",
+    "de": "beschleunigen",
+    "fr": "accélérer"
+  },
+  {
+    "id": 504,
+    "en": "accompany",
+    "tr": "eşlik etmek",
+    "es": "acompañar",
+    "de": "begleiten",
+    "fr": "accompagner"
+  },
+  {
+    "id": 505,
+    "en": "accumulate",
+    "tr": "biriktirmek",
+    "es": "acumular",
+    "de": "akkumulieren",
+    "fr": "accumuler"
+  },
+  {
+    "id": 506,
+    "en": "acknowledge",
+    "tr": "kabul etmek",
+    "es": "reconocer",
+    "de": "anerkennen",
+    "fr": "reconnaître"
+  },
+  {
+    "id": 507,
+    "en": "adaptation",
+    "tr": "uyum",
+    "es": "adaptación",
+    "de": "Anpassung",
+    "fr": "adaptation"
+  },
+  {
+    "id": 508,
+    "en": "adequately",
+    "tr": "yeterli şekilde",
+    "es": "adecuadamente",
+    "de": "ausreichend",
+    "fr": "de manière adéquate"
+  },
+  {
+    "id": 509,
+    "en": "adjacent",
+    "tr": "bitişik",
+    "es": "adyacente",
+    "de": "benachbart",
+    "fr": "adjacent"
+  },
+  {
+    "id": 510,
+    "en": "administer",
+    "tr": "yönetmek",
+    "es": "administrar",
+    "de": "verwalten",
+    "fr": "administrer"
+  },
+  {
+    "id": 511,
+    "en": "advocate",
+    "tr": "savunmak",
+    "es": "defensor",
+    "de": "Fürsprecher",
+    "fr": "avocat"
+  },
+  {
+    "id": 512,
+    "en": "allocate",
+    "tr": "tahsis etmek",
+    "es": "asignar",
+    "de": "zuordnen",
+    "fr": "allouer"
+  },
+  {
+    "id": 513,
+    "en": "alteration",
+    "tr": "değişiklik",
+    "es": "modificación",
+    "de": "Änderung",
+    "fr": "altération"
+  },
+  {
+    "id": 514,
+    "en": "alternative",
+    "tr": "alternatif",
+    "es": "alternativa",
+    "de": "Alternative",
+    "fr": "alternative"
+  },
+  {
+    "id": 515,
+    "en": "ambiguous",
+    "tr": "belirsiz",
+    "es": "ambiguo",
+    "de": "mehrdeutig",
+    "fr": "ambiguë"
+  },
+  {
+    "id": 516,
+    "en": "amend",
+    "tr": "değiştirmek (resmi)",
+    "es": "enmendar",
+    "de": "ändern",
+    "fr": "modifier"
+  },
+  {
+    "id": 517,
+    "en": "anticipation",
+    "tr": "beklenti",
+    "es": "anticipación",
+    "de": "Vorwegnahme",
+    "fr": "anticipation"
+  },
+  {
+    "id": 518,
+    "en": "apparent",
+    "tr": "açık / belirgin",
+    "es": "aparente",
+    "de": "ersichtlich",
+    "fr": "apparent"
+  },
+  {
+    "id": 519,
+    "en": "apply",
+    "tr": "uygulamak",
+    "es": "aplicar",
+    "de": "anwenden",
+    "fr": "appliquer"
+  },
+  {
+    "id": 520,
+    "en": "improve",
+    "tr": "geliştirmek",
+    "es": "mejorar",
+    "de": "verbessern",
+    "fr": "améliorer"
+  },
+  {
+    "id": 521,
+    "en": "enhance",
+    "tr": "geliştirmek / güçlendirmek",
+    "es": "mejorar",
+    "de": "erweitern",
+    "fr": "améliorer"
+  },
+  {
+    "id": 522,
+    "en": "upgrade",
+    "tr": "yükseltmek",
+    "es": "mejora",
+    "de": "Upgrade",
+    "fr": "mise à niveau"
+  },
+  {
+    "id": 523,
+    "en": "optimize",
+    "tr": "optimize etmek",
+    "es": "optimizar",
+    "de": "optimieren",
+    "fr": "optimiser"
+  },
+  {
+    "id": 524,
+    "en": "refine",
+    "tr": "iyileştirmek",
+    "es": "refinar",
+    "de": "verfeinern",
+    "fr": "affiner"
+  },
+  {
+    "id": 525,
+    "en": "revise",
+    "tr": "gözden geçirmek",
+    "es": "revisar",
+    "de": "überarbeiten",
+    "fr": "réviser"
+  },
+  {
+    "id": 526,
+    "en": "review",
+    "tr": "incelemek",
+    "es": "revisar",
+    "de": "Rezension",
+    "fr": "revoir"
+  },
+  {
+    "id": 527,
+    "en": "analyze",
+    "tr": "analiz etmek",
+    "es": "analizar",
+    "de": "analysieren",
+    "fr": "analyser"
+  },
+  {
+    "id": 528,
+    "en": "investigate",
+    "tr": "araştırmak",
+    "es": "investigar",
+    "de": "untersuchen",
+    "fr": "enquêter"
+  },
+  {
+    "id": 529,
+    "en": "explore",
+    "tr": "araştırmak",
+    "es": "explorar",
+    "de": "erkunden",
+    "fr": "explorer"
+  },
+  {
+    "id": 530,
+    "en": "discover",
+    "tr": "keşfetmek",
+    "es": "descubrir",
+    "de": "entdecken",
+    "fr": "découvrir"
+  },
+  {
+    "id": 531,
+    "en": "detect",
+    "tr": "tespit etmek",
+    "es": "detectar",
+    "de": "erkennen",
+    "fr": "détecter"
+  },
+  {
+    "id": 532,
+    "en": "observe",
+    "tr": "gözlemlemek",
+    "es": "observar",
+    "de": "beobachten",
+    "fr": "observer"
+  },
+  {
+    "id": 533,
+    "en": "monitor",
+    "tr": "izlemek",
+    "es": "monitor",
+    "de": "Monitor",
+    "fr": "moniteur"
+  },
+  {
+    "id": 534,
+    "en": "measure",
+    "tr": "ölçmek",
+    "es": "medida",
+    "de": "messen",
+    "fr": "mesure"
+  },
+  {
+    "id": 535,
+    "en": "calculate",
+    "tr": "hesaplamak",
+    "es": "calcular",
+    "de": "berechnen",
+    "fr": "calculer"
+  },
+  {
+    "id": 536,
+    "en": "estimate",
+    "tr": "tahmin etmek",
+    "es": "estimar",
+    "de": "schätzen",
+    "fr": "estimation"
+  },
+  {
+    "id": 537,
+    "en": "predict",
+    "tr": "öngörmek",
+    "es": "predecir",
+    "de": "vorhersagen",
+    "fr": "prédire"
+  },
+  {
+    "id": 538,
+    "en": "forecast",
+    "tr": "tahmin etmek",
+    "es": "pronóstico",
+    "de": "Vorhersage",
+    "fr": "prévision"
+  },
+  {
+    "id": 539,
+    "en": "anticipate",
+    "tr": "önceden tahmin etmek",
+    "es": "anticipar",
+    "de": "antizipieren",
+    "fr": "anticiper"
+  },
+  {
+    "id": 540,
+    "en": "support",
+    "tr": "desteklemek",
+    "es": "apoyo",
+    "de": "Unterstützung",
+    "fr": "soutien"
+  },
+  {
+    "id": 541,
+    "en": "encourage",
+    "tr": "teşvik etmek",
+    "es": "alentar",
+    "de": "ermutigen",
+    "fr": "encourager"
+  },
+  {
+    "id": 542,
+    "en": "promote",
+    "tr": "teşvik etmek / desteklemek",
+    "es": "promover",
+    "de": "fördern",
+    "fr": "promouvoir"
+  },
+  {
+    "id": 543,
+    "en": "facilitate",
+    "tr": "kolaylaştırmak",
+    "es": "facilitar",
+    "de": "erleichtern",
+    "fr": "faciliter"
+  },
+  {
+    "id": 544,
+    "en": "enable",
+    "tr": "mümkün kılmak",
+    "es": "permitir",
+    "de": "aktivieren",
+    "fr": "activer"
+  },
+  {
+    "id": 545,
+    "en": "allow",
+    "tr": "izin vermek",
+    "es": "permitir",
+    "de": "erlauben",
+    "fr": "permettre"
+  },
+  {
+    "id": 546,
+    "en": "permit",
+    "tr": "izin vermek",
+    "es": "permiso",
+    "de": "erlauben",
+    "fr": "permis"
+  },
+  {
+    "id": 547,
+    "en": "prevent",
+    "tr": "engellemek",
+    "es": "prevenir",
+    "de": "verhindern",
+    "fr": "prévenir"
+  },
+  {
+    "id": 548,
+    "en": "avoid",
+    "tr": "kaçınmak",
+    "es": "evitar",
+    "de": "vermeiden",
+    "fr": "éviter"
+  },
+  {
+    "id": 549,
+    "en": "reduce",
+    "tr": "azaltmak",
+    "es": "reducir",
+    "de": "reduzieren",
+    "fr": "réduire"
+  },
+  {
+    "id": 550,
+    "en": "minimize",
+    "tr": "en aza indirmek",
+    "es": "minimizar",
+    "de": "minimieren",
+    "fr": "minimiser"
+  },
+  {
+    "id": 551,
+    "en": "maximize",
+    "tr": "en üst düzeye çıkarmak",
+    "es": "maximizar",
+    "de": "maximieren",
+    "fr": "maximiser"
+  },
+  {
+    "id": 552,
+    "en": "increase",
+    "tr": "artırmak",
+    "es": "aumentar",
+    "de": "Zunahme",
+    "fr": "augmenter"
+  },
+  {
+    "id": 553,
+    "en": "decline",
+    "tr": "azalmak",
+    "es": "rechazar",
+    "de": "Abfall",
+    "fr": "déclin"
+  },
+  {
+    "id": 554,
+    "en": "drop",
+    "tr": "düşmek",
+    "es": "gota",
+    "de": "fallen",
+    "fr": "baisse"
+  },
+  {
+    "id": 555,
+    "en": "rise",
+    "tr": "yükselmek",
+    "es": "elevar",
+    "de": "erheben",
+    "fr": "augmenter"
+  },
+  {
+    "id": 556,
+    "en": "grow",
+    "tr": "büyümek",
+    "es": "crecer",
+    "de": "wachsen",
+    "fr": "grandir"
+  },
+  {
+    "id": 557,
+    "en": "develop",
+    "tr": "gelişmek",
+    "es": "desarrollar",
+    "de": "entwickeln",
+    "fr": "développer"
+  },
+  {
+    "id": 558,
+    "en": "progress",
+    "tr": "ilerlemek",
+    "es": "progreso",
+    "de": "Fortschritt",
+    "fr": "progrès"
+  },
+  {
+    "id": 559,
+    "en": "advance",
+    "tr": "ilerlemek",
+    "es": "avance",
+    "de": "Vorauszahlung",
+    "fr": "avance"
+  },
+  {
+    "id": 560,
+    "en": "achieve",
+    "tr": "başarmak",
+    "es": "lograr",
+    "de": "erreichen",
+    "fr": "atteindre"
+  },
+  {
+    "id": 561,
+    "en": "accomplish",
+    "tr": "gerçekleştirmek",
+    "es": "lograr",
+    "de": "erreichen",
+    "fr": "accomplir"
+  },
+  {
+    "id": 562,
+    "en": "attain",
+    "tr": "elde etmek",
+    "es": "alcanzar",
+    "de": "erreichen",
+    "fr": "atteindre"
+  },
+  {
+    "id": 563,
+    "en": "obtain",
+    "tr": "elde etmek",
+    "es": "obtener",
+    "de": "erhalten",
+    "fr": "obtenir"
+  },
+  {
+    "id": 564,
+    "en": "acquire",
+    "tr": "edinmek",
+    "es": "adquirir",
+    "de": "erwerben",
+    "fr": "acquérir"
+  },
+  {
+    "id": 565,
+    "en": "secure",
+    "tr": "elde etmek / güvenceye almak",
+    "es": "seguro",
+    "de": "sicher",
+    "fr": "sécurisé"
+  },
+  {
+    "id": 566,
+    "en": "earn",
+    "tr": "kazanmak",
+    "es": "ganar",
+    "de": "verdienen",
+    "fr": "gagner"
+  },
+  {
+    "id": 567,
+    "en": "win",
+    "tr": "kazanmak",
+    "es": "ganar",
+    "de": "gewinnen",
+    "fr": "gagner"
+  },
+  {
+    "id": 568,
+    "en": "reach",
+    "tr": "ulaşmak",
+    "es": "alcanzar",
+    "de": "erreichen",
+    "fr": "atteindre"
+  },
+  {
+    "id": 569,
+    "en": "meet",
+    "tr": "karşılamak",
+    "es": "encontrarse",
+    "de": "treffen",
+    "fr": "rencontrer"
+  },
+  {
+    "id": 570,
+    "en": "fulfill",
+    "tr": "yerine getirmek",
+    "es": "realizar",
+    "de": "erfüllen",
+    "fr": "remplir"
+  },
+  {
+    "id": 571,
+    "en": "satisfy",
+    "tr": "tatmin etmek",
+    "es": "satisfacer",
+    "de": "erfüllen",
+    "fr": "satisfaire"
+  },
+  {
+    "id": 572,
+    "en": "solve",
+    "tr": "çözmek",
+    "es": "resolver",
+    "de": "lösen",
+    "fr": "résoudre"
+  },
+  {
+    "id": 573,
+    "en": "overcome",
+    "tr": "üstesinden gelmek",
+    "es": "superar",
+    "de": "überwinden",
+    "fr": "surmonter"
+  },
+  {
+    "id": 574,
+    "en": "handle",
+    "tr": "başa çıkmak",
+    "es": "manejar",
+    "de": "handhaben",
+    "fr": "poignée"
+  },
+  {
+    "id": 575,
+    "en": "manage",
+    "tr": "yönetmek",
+    "es": "administrar",
+    "de": "verwalten",
+    "fr": "gérer"
+  },
+  {
+    "id": 576,
+    "en": "control",
+    "tr": "kontrol etmek",
+    "es": "control",
+    "de": "Kontrolle",
+    "fr": "contrôle"
+  },
+  {
+    "id": 577,
+    "en": "regulate",
+    "tr": "düzenlemek",
+    "es": "regular",
+    "de": "regulieren",
+    "fr": "réglementer"
+  },
+  {
+    "id": 578,
+    "en": "direct",
+    "tr": "yönlendirmek",
+    "es": "directo",
+    "de": "direkt",
+    "fr": "direct"
+  },
+  {
+    "id": 579,
+    "en": "guide",
+    "tr": "rehberlik etmek",
+    "es": "guía",
+    "de": "Führung",
+    "fr": "guide"
+  },
+  {
+    "id": 580,
+    "en": "combine",
+    "tr": "birleştirmek",
+    "es": "combinar",
+    "de": "kombinieren",
+    "fr": "combiner"
+  },
+  {
+    "id": 581,
+    "en": "integrate",
+    "tr": "entegre etmek",
+    "es": "integrar",
+    "de": "integrieren",
+    "fr": "intégrer"
+  },
+  {
+    "id": 582,
+    "en": "separate",
+    "tr": "ayırmak",
+    "es": "separado",
+    "de": "separate",
+    "fr": "séparé"
+  },
+  {
+    "id": 583,
+    "en": "divide",
+    "tr": "bölmek",
+    "es": "dividir",
+    "de": "teilen",
+    "fr": "diviser"
+  },
+  {
+    "id": 584,
+    "en": "distinguish",
+    "tr": "ayırt etmek",
+    "es": "distinguir",
+    "de": "unterscheiden",
+    "fr": "distinguer"
+  },
+  {
+    "id": 585,
+    "en": "differentiate",
+    "tr": "farklılaştırmak",
+    "es": "diferenciar",
+    "de": "unterscheiden",
+    "fr": "différencier"
+  },
+  {
+    "id": 586,
+    "en": "classify",
+    "tr": "sınıflandırmak",
+    "es": "clasificar",
+    "de": "klassifizieren",
+    "fr": "classer"
+  },
+  {
+    "id": 587,
+    "en": "categorize",
+    "tr": "kategorize etmek",
+    "es": "clasificar por categorías",
+    "de": "kategorisieren",
+    "fr": "classer par catégories"
+  },
+  {
+    "id": 588,
+    "en": "organize",
+    "tr": "düzenlemek",
+    "es": "organizar",
+    "de": "organisieren",
+    "fr": "organiser"
+  },
+  {
+    "id": 589,
+    "en": "arrange",
+    "tr": "düzenlemek",
+    "es": "arreglar",
+    "de": "arrangieren",
+    "fr": "organiser"
+  },
+  {
+    "id": 590,
+    "en": "structure",
+    "tr": "yapılandırmak",
+    "es": "estructura",
+    "de": "Struktur",
+    "fr": "structure"
+  },
+  {
+    "id": 591,
+    "en": "construct",
+    "tr": "inşa etmek",
+    "es": "construir",
+    "de": "Konstrukt",
+    "fr": "construction"
+  },
+  {
+    "id": 592,
+    "en": "design",
+    "tr": "tasarlamak",
+    "es": "diseño",
+    "de": "Design",
+    "fr": "conception"
+  },
+  {
+    "id": 593,
+    "en": "create",
+    "tr": "yaratmak",
+    "es": "crear",
+    "de": "erstellen",
+    "fr": "créer"
+  },
+  {
+    "id": 594,
+    "en": "produce",
+    "tr": "üretmek",
+    "es": "producir",
+    "de": "produzieren",
+    "fr": "produire"
+  },
+  {
+    "id": 595,
+    "en": "generate",
+    "tr": "üretmek / oluşturmak",
+    "es": "generar",
+    "de": "erzeugen",
+    "fr": "générer"
+  },
+  {
+    "id": 596,
+    "en": "form",
+    "tr": "oluşturmak",
+    "es": "forma",
+    "de": "bilden",
+    "fr": "formulaire"
+  },
+  {
+    "id": 597,
+    "en": "build",
+    "tr": "inşa etmek",
+    "es": "construir",
+    "de": "bauen",
+    "fr": "construire"
+  },
+  {
+    "id": 598,
+    "en": "establish",
+    "tr": "kurmak",
+    "es": "establecer",
+    "de": "gründen",
+    "fr": "établir"
+  },
+  {
+    "id": 599,
+    "en": "found",
+    "tr": "kurmak",
+    "es": "encontró",
+    "de": "gefunden",
+    "fr": "trouvé"
+  },
+  {
+    "id": 600,
+    "en": "adapt",
+    "tr": "uyum sağlamak",
+    "es": "adaptar",
+    "de": "anpassen",
+    "fr": "adapter"
+  },
+  {
+    "id": 601,
+    "en": "adopt",
+    "tr": "benimsemek",
+    "es": "adoptar",
+    "de": "adoptieren",
+    "fr": "adopter"
+  },
+  {
+    "id": 602,
+    "en": "adjust",
+    "tr": "ayarlamak / uyum sağlamak",
+    "es": "ajustar",
+    "de": "anpassen",
+    "fr": "ajuster"
+  },
+  {
+    "id": 603,
+    "en": "alter",
+    "tr": "değiştirmek",
+    "es": "alterar",
+    "de": "ändern",
+    "fr": "modifier"
+  },
+  {
+    "id": 604,
+    "en": "modify",
+    "tr": "değiştirmek",
+    "es": "modificar",
+    "de": "ändern",
+    "fr": "modifier"
+  },
+  {
+    "id": 605,
+    "en": "transform",
+    "tr": "dönüştürmek",
+    "es": "transformar",
+    "de": "verwandeln",
+    "fr": "transformer"
+  },
+  {
+    "id": 606,
+    "en": "replace",
+    "tr": "yerine koymak",
+    "es": "reemplazar",
+    "de": "ersetzen",
+    "fr": "remplacer"
+  },
+  {
+    "id": 607,
+    "en": "substitute",
+    "tr": "yerine kullanmak",
+    "es": "sustituto",
+    "de": "Ersatz",
+    "fr": "remplaçant"
+  },
+  {
+    "id": 608,
+    "en": "eliminate",
+    "tr": "ortadan kaldırmak",
+    "es": "eliminar",
+    "de": "beseitigen",
+    "fr": "éliminer"
+  },
+  {
+    "id": 609,
+    "en": "remove",
+    "tr": "kaldırmak",
+    "es": "eliminar",
+    "de": "entfernen",
+    "fr": "retirer"
+  },
+  {
+    "id": 610,
+    "en": "retain",
+    "tr": "korumak",
+    "es": "retener",
+    "de": "zurückbehalten",
+    "fr": "retenir"
+  },
+  {
+    "id": 611,
+    "en": "preserve",
+    "tr": "muhafaza etmek",
+    "es": "preservar",
+    "de": "bewahren",
+    "fr": "préserver"
+  },
+  {
+    "id": 612,
+    "en": "protect",
+    "tr": "korumak",
+    "es": "proteger",
+    "de": "schützen",
+    "fr": "protéger"
+  },
+  {
+    "id": 613,
+    "en": "maintain",
+    "tr": "sürdürmek",
+    "es": "mantener",
+    "de": "pflegen",
+    "fr": "maintenir"
+  },
+  {
+    "id": 614,
+    "en": "sustain",
+    "tr": "devam ettirmek",
+    "es": "sostener",
+    "de": "aufrechterhalten",
+    "fr": "soutenir"
+  },
+  {
+    "id": 615,
+    "en": "strengthen",
+    "tr": "güçlendirmek",
+    "es": "fortalecer",
+    "de": "stärken",
+    "fr": "renforcer"
+  },
+  {
+    "id": 616,
+    "en": "weaken",
+    "tr": "zayıflatmak",
+    "es": "debilitar",
+    "de": "schwächen",
+    "fr": "affaiblir"
+  },
+  {
+    "id": 617,
+    "en": "limit",
+    "tr": "sınırlamak",
+    "es": "límite",
+    "de": "Limit",
+    "fr": "limite"
+  },
+  {
+    "id": 618,
+    "en": "restrict",
+    "tr": "kısıtlamak",
+    "es": "restringir",
+    "de": "beschränken",
+    "fr": "limiter"
+  },
+  {
+    "id": 619,
+    "en": "expand",
+    "tr": "genişletmek",
+    "es": "expandir",
+    "de": "expandieren",
+    "fr": "développer"
+  },
+  {
+    "id": 620,
+    "en": "available",
+    "tr": "mevcut",
+    "es": "disponible",
+    "de": "verfügbar",
+    "fr": "disponible"
+  },
+  {
+    "id": 621,
+    "en": "possible",
+    "tr": "mümkün",
+    "es": "posible",
+    "de": "möglich",
+    "fr": "possible"
+  },
+  {
+    "id": 622,
+    "en": "likely",
+    "tr": "muhtemel",
+    "es": "probable",
+    "de": "wahrscheinlich",
+    "fr": "probable"
+  },
+  {
+    "id": 623,
+    "en": "unlikely",
+    "tr": "pek olası değil",
+    "es": "improbable",
+    "de": "unwahrscheinlich",
+    "fr": "peu probable"
+  },
+  {
+    "id": 624,
+    "en": "apparent",
+    "tr": "açık / belirgin",
+    "es": "aparente",
+    "de": "ersichtlich",
+    "fr": "apparent"
+  },
+  {
+    "id": 625,
+    "en": "obvious",
+    "tr": "bariz",
+    "es": "obvio",
+    "de": "offensichtlich",
+    "fr": "évident"
+  },
+  {
+    "id": 626,
+    "en": "clear",
+    "tr": "açık",
+    "es": "claro",
+    "de": "klar",
+    "fr": "clair"
+  },
+  {
+    "id": 627,
+    "en": "uncertain",
+    "tr": "belirsiz",
+    "es": "incierto",
+    "de": "unsicher",
+    "fr": "incertain"
+  },
+  {
+    "id": 628,
+    "en": "varied",
+    "tr": "çeşitli",
+    "es": "variado",
+    "de": "abwechslungsreich",
+    "fr": "varié"
+  },
+  {
+    "id": 629,
+    "en": "limited",
+    "tr": "sınırlı",
+    "es": "limitado",
+    "de": "beschränkt",
+    "fr": "limité"
+  },
+  {
+    "id": 630,
+    "en": "sufficient",
+    "tr": "yeterli",
+    "es": "suficiente",
+    "de": "ausreichend",
+    "fr": "suffisant"
+  },
+  {
+    "id": 631,
+    "en": "adequate",
+    "tr": "yeterli",
+    "es": "adecuado",
+    "de": "angemessen",
+    "fr": "adéquat"
+  },
+  {
+    "id": 632,
+    "en": "appropriate",
+    "tr": "uygun",
+    "es": "adecuado",
+    "de": "geeignet",
+    "fr": "approprié"
+  },
+  {
+    "id": 633,
+    "en": "relevant",
+    "tr": "ilgili",
+    "es": "importante",
+    "de": "relevant",
+    "fr": "pertinent"
+  },
+  {
+    "id": 634,
+    "en": "related",
+    "tr": "ilişkili",
+    "es": "relacionado",
+    "de": "verwandt",
+    "fr": "en rapport"
+  },
+  {
+    "id": 635,
+    "en": "independent",
+    "tr": "bağımsız",
+    "es": "independiente",
+    "de": "unabhängig",
+    "fr": "indépendant"
+  },
+  {
+    "id": 636,
+    "en": "dependent",
+    "tr": "bağımlı",
+    "es": "dependiente",
+    "de": "abhängig",
+    "fr": "dépendant"
+  },
+  {
+    "id": 637,
+    "en": "similarity",
+    "tr": "benzerlik",
+    "es": "semejanza",
+    "de": "Ähnlichkeit",
+    "fr": "similarité"
+  },
+  {
+    "id": 638,
+    "en": "difference",
+    "tr": "fark",
+    "es": "diferencia",
+    "de": "Unterschied",
+    "fr": "différence"
+  },
+  {
+    "id": 639,
+    "en": "relationship",
+    "tr": "ilişki",
+    "es": "relación",
+    "de": "Beziehung",
+    "fr": "relation"
+  },
+  {
+    "id": 640,
+    "en": "policy",
+    "tr": "politika",
+    "es": "política",
+    "de": "Politik",
+    "fr": "politique"
+  },
+  {
+    "id": 641,
+    "en": "strategy",
+    "tr": "strateji",
+    "es": "estrategia",
+    "de": "Strategie",
+    "fr": "stratégie"
+  },
+  {
+    "id": 642,
+    "en": "decision",
+    "tr": "karar",
+    "es": "decisión",
+    "de": "Entscheidung",
+    "fr": "décision"
+  },
+  {
+    "id": 643,
+    "en": "management",
+    "tr": "yönetim",
+    "es": "gestión",
+    "de": "Management",
+    "fr": "gestion"
+  },
+  {
+    "id": 644,
+    "en": "organization",
+    "tr": "organizasyon",
+    "es": "organización",
+    "de": "Organisation",
+    "fr": "organisation"
+  },
+  {
+    "id": 645,
+    "en": "institution",
+    "tr": "kurum",
+    "es": "institución",
+    "de": "Institution",
+    "fr": "institution"
+  },
+  {
+    "id": 646,
+    "en": "government",
+    "tr": "hükümet",
+    "es": "gobierno",
+    "de": "Regierung",
+    "fr": "gouvernement"
+  },
+  {
+    "id": 647,
+    "en": "authority",
+    "tr": "otorite",
+    "es": "autoridad",
+    "de": "Behörde",
+    "fr": "autorité"
+  },
+  {
+    "id": 648,
+    "en": "law",
+    "tr": "yasa",
+    "es": "ley",
+    "de": "Gesetz",
+    "fr": "loi"
+  },
+  {
+    "id": 649,
+    "en": "regulation",
+    "tr": "düzenleme",
+    "es": "regulación",
+    "de": "Verordnung",
+    "fr": "règlement"
+  },
+  {
+    "id": 650,
+    "en": "agreement",
+    "tr": "anlaşma",
+    "es": "acuerdo",
+    "de": "Vereinbarung",
+    "fr": "accord"
+  },
+  {
+    "id": 651,
+    "en": "conflict",
+    "tr": "çatışma",
+    "es": "conflicto",
+    "de": "Konflikt",
+    "fr": "conflit"
+  },
+  {
+    "id": 652,
+    "en": "cooperation",
+    "tr": "iş birliği",
+    "es": "cooperación",
+    "de": "Zusammenarbeit",
+    "fr": "coopération"
+  },
+  {
+    "id": 653,
+    "en": "competition",
+    "tr": "rekabet",
+    "es": "competencia",
+    "de": "Wettbewerb",
+    "fr": "concours"
+  },
+  {
+    "id": 654,
+    "en": "market",
+    "tr": "piyasa",
+    "es": "mercado",
+    "de": "Markt",
+    "fr": "marché"
+  },
+  {
+    "id": 655,
+    "en": "economy",
+    "tr": "ekonomi",
+    "es": "economía",
+    "de": "Wirtschaft",
+    "fr": "économie"
+  },
+  {
+    "id": 656,
+    "en": "industry",
+    "tr": "endüstri",
+    "es": "industria",
+    "de": "Industrie",
+    "fr": "industrie"
+  },
+  {
+    "id": 657,
+    "en": "production",
+    "tr": "üretim",
+    "es": "producción",
+    "de": "Produktion",
+    "fr": "production"
+  },
+  {
+    "id": 658,
+    "en": "consumption",
+    "tr": "tüketim",
+    "es": "consumo",
+    "de": "Verbrauch",
+    "fr": "consommation"
+  },
+  {
+    "id": 659,
+    "en": "distribution",
+    "tr": "dağıtım",
+    "es": "distribución",
+    "de": "Verteilung",
+    "fr": "distribution"
+  },
+  {
+    "id": 660,
+    "en": "environment",
+    "tr": "çevre",
+    "es": "ambiente",
+    "de": "Umfeld",
+    "fr": "environnement"
+  },
+  {
+    "id": 661,
+    "en": "climate",
+    "tr": "iklim",
+    "es": "clima",
+    "de": "Klima",
+    "fr": "climat"
+  },
+  {
+    "id": 662,
+    "en": "resource",
+    "tr": "kaynak",
+    "es": "recurso",
+    "de": "Ressource",
+    "fr": "ressource"
+  },
+  {
+    "id": 663,
+    "en": "energy",
+    "tr": "enerji",
+    "es": "energía",
+    "de": "Energie",
+    "fr": "énergie"
+  },
+  {
+    "id": 664,
+    "en": "population",
+    "tr": "nüfus",
+    "es": "población",
+    "de": "Bevölkerung",
+    "fr": "population"
+  },
+  {
+    "id": 665,
+    "en": "community",
+    "tr": "topluluk",
+    "es": "comunidad",
+    "de": "Gemeinschaft",
+    "fr": "communauté"
+  },
+  {
+    "id": 666,
+    "en": "society",
+    "tr": "toplum",
+    "es": "sociedad",
+    "de": "Gesellschaft",
+    "fr": "société"
+  },
+  {
+    "id": 667,
+    "en": "culture",
+    "tr": "kültür",
+    "es": "cultura",
+    "de": "Kultur",
+    "fr": "culture"
+  },
+  {
+    "id": 668,
+    "en": "tradition",
+    "tr": "gelenek",
+    "es": "tradición",
+    "de": "Tradition",
+    "fr": "tradition"
+  },
+  {
+    "id": 669,
+    "en": "behavior",
+    "tr": "davranış",
+    "es": "comportamiento",
+    "de": "Verhalten",
+    "fr": "comportement"
+  },
+  {
+    "id": 670,
+    "en": "attitude",
+    "tr": "tutum",
+    "es": "actitud",
+    "de": "Attitüde",
+    "fr": "attitude"
+  },
+  {
+    "id": 671,
+    "en": "belief",
+    "tr": "inanç",
+    "es": "creencia",
+    "de": "Glauben",
+    "fr": "croyance"
+  },
+  {
+    "id": 672,
+    "en": "value",
+    "tr": "değer",
+    "es": "valor",
+    "de": "Wert",
+    "fr": "valeur"
+  },
+  {
+    "id": 673,
+    "en": "education",
+    "tr": "eğitim",
+    "es": "educación",
+    "de": "Ausbildung",
+    "fr": "éducation"
+  },
+  {
+    "id": 674,
+    "en": "knowledge",
+    "tr": "bilgi",
+    "es": "conocimiento",
+    "de": "Wissen",
+    "fr": "connaissance"
+  },
+  {
+    "id": 675,
+    "en": "skill",
+    "tr": "beceri",
+    "es": "habilidad",
+    "de": "Fähigkeit",
+    "fr": "compétence"
+  },
+  {
+    "id": 676,
+    "en": "technology",
+    "tr": "teknoloji",
+    "es": "tecnología",
+    "de": "Technologie",
+    "fr": "technologie"
+  },
+  {
+    "id": 677,
+    "en": "innovation",
+    "tr": "yenilik",
+    "es": "innovación",
+    "de": "Innovation",
+    "fr": "innovation"
+  },
+  {
+    "id": 678,
+    "en": "invention",
+    "tr": "icat",
+    "es": "invención",
+    "de": "Erfindung",
+    "fr": "invention"
+  },
+  {
+    "id": 679,
+    "en": "discovery",
+    "tr": "keşif",
+    "es": "descubrimiento",
+    "de": "Entdeckung",
+    "fr": "découverte"
+  },
+  {
+    "id": 680,
+    "en": "challenge",
+    "tr": "meydan okumak / zorluk",
+    "es": "desafío",
+    "de": "Herausforderung",
+    "fr": "défi"
+  },
+  {
+    "id": 681,
+    "en": "threat",
+    "tr": "tehdit",
+    "es": "amenaza",
+    "de": "Gefahr",
+    "fr": "menace"
+  },
+  {
+    "id": 682,
+    "en": "risk",
+    "tr": "risk",
+    "es": "riesgo",
+    "de": "Risiko",
+    "fr": "risque"
+  },
+  {
+    "id": 683,
+    "en": "opportunity",
+    "tr": "fırsat",
+    "es": "oportunidad",
+    "de": "Gelegenheit",
+    "fr": "opportunité"
+  },
+  {
+    "id": 684,
+    "en": "advantage",
+    "tr": "avantaj",
+    "es": "ventaja",
+    "de": "Vorteil",
+    "fr": "avantage"
+  },
+  {
+    "id": 685,
+    "en": "disadvantage",
+    "tr": "dezavantaj",
+    "es": "desventaja",
+    "de": "Nachteil",
+    "fr": "inconvénient"
+  },
+  {
+    "id": 686,
+    "en": "benefit",
+    "tr": "fayda",
+    "es": "beneficio",
+    "de": "Nutzen",
+    "fr": "avantage"
+  },
+  {
+    "id": 687,
+    "en": "damage",
+    "tr": "zarar",
+    "es": "daño",
+    "de": "Schaden",
+    "fr": "dommage"
+  },
+  {
+    "id": 688,
+    "en": "loss",
+    "tr": "kayıp",
+    "es": "pérdida",
+    "de": "Verlust",
+    "fr": "perte"
+  },
+  {
+    "id": 689,
+    "en": "gain",
+    "tr": "kazanç",
+    "es": "ganar",
+    "de": "gewinnen",
+    "fr": "gagner"
+  },
+  {
+    "id": 690,
+    "en": "growth",
+    "tr": "büyüme",
+    "es": "crecimiento",
+    "de": "Wachstum",
+    "fr": "croissance"
+  },
+  {
+    "id": 691,
+    "en": "decline",
+    "tr": "düşüş",
+    "es": "rechazar",
+    "de": "Abfall",
+    "fr": "déclin"
+  },
+  {
+    "id": 692,
+    "en": "increase",
+    "tr": "artış",
+    "es": "aumentar",
+    "de": "Zunahme",
+    "fr": "augmenter"
+  },
+  {
+    "id": 693,
+    "en": "reduction",
+    "tr": "azalma",
+    "es": "reducción",
+    "de": "Reduktion",
+    "fr": "réduction"
+  },
+  {
+    "id": 694,
+    "en": "change",
+    "tr": "değişim",
+    "es": "cambiar",
+    "de": "ändern",
+    "fr": "changement"
+  },
+  {
+    "id": 695,
+    "en": "shift",
+    "tr": "kayma / değişim",
+    "es": "cambio",
+    "de": "Schicht",
+    "fr": "changement"
+  },
+  {
+    "id": 696,
+    "en": "transition",
+    "tr": "geçiş",
+    "es": "transición",
+    "de": "Übergang",
+    "fr": "transition"
+  },
+  {
+    "id": 697,
+    "en": "stage",
+    "tr": "aşama",
+    "es": "escenario",
+    "de": "Bühne",
+    "fr": "scène"
+  },
+  {
+    "id": 698,
+    "en": "period",
+    "tr": "dönem",
+    "es": "período",
+    "de": "Zeitraum",
+    "fr": "période"
+  },
+  {
+    "id": 699,
+    "en": "era",
+    "tr": "çağ",
+    "es": "era",
+    "de": "Epoche",
+    "fr": "ère"
+  },
+  {
+    "id": 700,
+    "en": "assume",
+    "tr": "varsaymak",
+    "es": "asumir",
+    "de": "annehmen",
+    "fr": "supposer"
+  },
+  {
+    "id": 701,
+    "en": "argue",
+    "tr": "savunmak / iddia etmek",
+    "es": "argumentar",
+    "de": "argumentieren",
+    "fr": "argumenter"
+  },
+  {
+    "id": 702,
+    "en": "claim",
+    "tr": "iddia etmek",
+    "es": "afirmar",
+    "de": "beanspruchen",
+    "fr": "réclamer"
+  },
+  {
+    "id": 703,
+    "en": "propose",
+    "tr": "önermek",
+    "es": "proponer",
+    "de": "vorschlagen",
+    "fr": "proposer"
+  },
+  {
+    "id": 704,
+    "en": "predict",
+    "tr": "tahmin etmek",
+    "es": "predecir",
+    "de": "vorhersagen",
+    "fr": "prédire"
+  },
+  {
+    "id": 705,
+    "en": "estimate",
+    "tr": "tahmin etmek",
+    "es": "estimar",
+    "de": "schätzen",
+    "fr": "estimation"
+  },
+  {
+    "id": 706,
+    "en": "evaluate",
+    "tr": "değerlendirmek",
+    "es": "evaluar",
+    "de": "auswerten",
+    "fr": "évaluer"
+  },
+  {
+    "id": 707,
+    "en": "compare",
+    "tr": "karşılaştırmak",
+    "es": "comparar",
+    "de": "vergleichen",
+    "fr": "comparer"
+  },
+  {
+    "id": 708,
+    "en": "contrast",
+    "tr": "karşılaştırmak / zıtlık göstermek",
+    "es": "contraste",
+    "de": "Kontrast",
+    "fr": "contraste"
+  },
+  {
+    "id": 709,
+    "en": "describe",
+    "tr": "tanımlamak",
+    "es": "describir",
+    "de": "beschreiben",
+    "fr": "décrire"
+  },
+  {
+    "id": 710,
+    "en": "explain",
+    "tr": "açıklamak",
+    "es": "explicar",
+    "de": "erklären",
+    "fr": "expliquer"
+  },
+  {
+    "id": 711,
+    "en": "define",
+    "tr": "tanımlamak",
+    "es": "definir",
+    "de": "definieren",
+    "fr": "définir"
+  },
+  {
+    "id": 712,
+    "en": "summarize",
+    "tr": "özetlemek",
+    "es": "resumir",
+    "de": "zusammenfassen",
+    "fr": "résumer"
+  },
+  {
+    "id": 713,
+    "en": "conclude",
+    "tr": "sonuç çıkarmak",
+    "es": "concluir",
+    "de": "abschließen",
+    "fr": "conclure"
+  },
+  {
+    "id": 714,
+    "en": "confirm",
+    "tr": "doğrulamak",
+    "es": "confirmar",
+    "de": "bestätigen",
+    "fr": "confirmer"
+  },
+  {
+    "id": 715,
+    "en": "reject",
+    "tr": "reddetmek",
+    "es": "rechazar",
+    "de": "ablehnen",
+    "fr": "rejeter"
+  },
+  {
+    "id": 716,
+    "en": "accept",
+    "tr": "kabul etmek",
+    "es": "aceptar",
+    "de": "akzeptieren",
+    "fr": "accepter"
+  },
+  {
+    "id": 717,
+    "en": "recognize",
+    "tr": "fark etmek",
+    "es": "reconocer",
+    "de": "erkennen",
+    "fr": "reconnaître"
+  },
+  {
+    "id": 718,
+    "en": "observe",
+    "tr": "gözlemlemek",
+    "es": "observar",
+    "de": "beobachten",
+    "fr": "observer"
+  },
+  {
+    "id": 719,
+    "en": "notice",
+    "tr": "fark etmek",
+    "es": "aviso",
+    "de": "beachten",
+    "fr": "avis"
+  },
+  {
+    "id": 720,
+    "en": "cause",
+    "tr": "neden olmak",
+    "es": "causa",
+    "de": "Ursache",
+    "fr": "cause"
+  },
+  {
+    "id": 721,
+    "en": "lead to",
+    "tr": "yol açmak",
+    "es": "conducir a",
+    "de": "führen zu",
+    "fr": "conduire à"
+  },
+  {
+    "id": 722,
+    "en": "result in",
+    "tr": "sonuçlanmak",
+    "es": "producir",
+    "de": "ergeben",
+    "fr": "aboutir à"
+  },
+  {
+    "id": 723,
+    "en": "depend on",
+    "tr": "bağlı olmak",
+    "es": "depender de",
+    "de": "hängen davon ab",
+    "fr": "dépendre de"
+  },
+  {
+    "id": 724,
+    "en": "relate to",
+    "tr": "ilgili olmak",
+    "es": "relacionarse con",
+    "de": "beziehen sich auf",
+    "fr": "se rapporter à"
+  },
+  {
+    "id": 725,
+    "en": "focus on",
+    "tr": "odaklanmak",
+    "es": "concentrarse en",
+    "de": "konzentrieren Sie sich auf",
+    "fr": "se concentrer sur"
+  },
+  {
+    "id": 726,
+    "en": "consist of",
+    "tr": "oluşmak",
+    "es": "consistir en",
+    "de": "bestehen aus",
+    "fr": "consister en"
+  },
+  {
+    "id": 727,
+    "en": "contribute to",
+    "tr": "katkıda bulunmak",
+    "es": "contribuir a",
+    "de": "dazu beitragen",
+    "fr": "contribuer à"
+  },
+  {
+    "id": 728,
+    "en": "prevent",
+    "tr": "engellemek",
+    "es": "prevenir",
+    "de": "verhindern",
+    "fr": "prévenir"
+  },
+  {
+    "id": 729,
+    "en": "avoid",
+    "tr": "kaçınmak",
+    "es": "evitar",
+    "de": "vermeiden",
+    "fr": "éviter"
+  },
+  {
+    "id": 730,
+    "en": "allow",
+    "tr": "izin vermek",
+    "es": "permitir",
+    "de": "erlauben",
+    "fr": "permettre"
+  },
+  {
+    "id": 731,
+    "en": "require",
+    "tr": "gerektirmek",
+    "es": "requerir",
+    "de": "erfordern",
+    "fr": "exiger"
+  },
+  {
+    "id": 732,
+    "en": "support",
+    "tr": "desteklemek",
+    "es": "apoyo",
+    "de": "Unterstützung",
+    "fr": "soutien"
+  },
+  {
+    "id": 733,
+    "en": "affect",
+    "tr": "etkilemek",
+    "es": "afectar",
+    "de": "beeinflussen",
+    "fr": "affecter"
+  },
+  {
+    "id": 734,
+    "en": "influence",
+    "tr": "etkilemek",
+    "es": "influencia",
+    "de": "beeinflussen",
+    "fr": "influence"
+  },
+  {
+    "id": 735,
+    "en": "provide",
+    "tr": "sağlamak",
+    "es": "proporcionar",
+    "de": "bieten",
+    "fr": "fournir"
+  },
+  {
+    "id": 736,
+    "en": "obtain",
+    "tr": "elde etmek",
+    "es": "obtener",
+    "de": "erhalten",
+    "fr": "obtenir"
+  },
+  {
+    "id": 737,
+    "en": "achieve",
+    "tr": "başarmak",
+    "es": "lograr",
+    "de": "erreichen",
+    "fr": "atteindre"
+  },
+  {
+    "id": 738,
+    "en": "involve",
+    "tr": "içermek",
+    "es": "involucrar",
+    "de": "einbeziehen",
+    "fr": "impliquer"
+  },
+  {
+    "id": 739,
+    "en": "include",
+    "tr": "dahil etmek",
+    "es": "incluir",
+    "de": "enthalten",
+    "fr": "inclure"
+  },
+  {
+    "id": 740,
+    "en": "significant",
+    "tr": "önemli",
+    "es": "significativo",
+    "de": "bedeutsam",
+    "fr": "significatif"
+  },
+  {
+    "id": 741,
+    "en": "substantial",
+    "tr": "büyük / önemli",
+    "es": "sustancial",
+    "de": "erheblich",
+    "fr": "substantiel"
+  },
+  {
+    "id": 742,
+    "en": "crucial",
+    "tr": "kritik",
+    "es": "crucial",
+    "de": "entscheidend",
+    "fr": "crucial"
+  },
+  {
+    "id": 743,
+    "en": "essential",
+    "tr": "gerekli",
+    "es": "básico",
+    "de": "essentiell",
+    "fr": "essentiel"
+  },
+  {
+    "id": 744,
+    "en": "reliable",
+    "tr": "güvenilir",
+    "es": "confiable",
+    "de": "zuverlässig",
+    "fr": "fiable"
+  },
+  {
+    "id": 745,
+    "en": "efficient",
+    "tr": "verimli",
+    "es": "eficiente",
+    "de": "effizient",
+    "fr": "efficace"
+  },
+  {
+    "id": 746,
+    "en": "effective",
+    "tr": "etkili",
+    "es": "eficaz",
+    "de": "wirksam",
+    "fr": "efficace"
+  },
+  {
+    "id": 747,
+    "en": "potential",
+    "tr": "potansiyel",
+    "es": "potencial",
+    "de": "Potenzial",
+    "fr": "potentiel"
+  },
+  {
+    "id": 748,
+    "en": "rapid",
+    "tr": "hızlı",
+    "es": "rápido",
+    "de": "schnell",
+    "fr": "rapide"
+  },
+  {
+    "id": 749,
+    "en": "gradual",
+    "tr": "kademeli",
+    "es": "gradual",
+    "de": "allmählich",
+    "fr": "graduel"
+  },
+  {
+    "id": 750,
+    "en": "widespread",
+    "tr": "yaygın",
+    "es": "generalizado",
+    "de": "weit verbreitet",
+    "fr": "répandu"
+  },
+  {
+    "id": 751,
+    "en": "common",
+    "tr": "yaygın",
+    "es": "común",
+    "de": "gemeinsam",
+    "fr": "commun"
+  },
+  {
+    "id": 752,
+    "en": "dominant",
+    "tr": "baskın",
+    "es": "dominante",
+    "de": "dominant",
+    "fr": "dominant"
+  },
+  {
+    "id": 753,
+    "en": "complex",
+    "tr": "karmaşık",
+    "es": "complejo",
+    "de": "Komplex",
+    "fr": "complexe"
+  },
+  {
+    "id": 754,
+    "en": "various",
+    "tr": "çeşitli",
+    "es": "varios",
+    "de": "verschieden",
+    "fr": "divers"
+  },
+  {
+    "id": 755,
+    "en": "numerous",
+    "tr": "çok sayıda",
+    "es": "numeroso",
+    "de": "zahlreich",
+    "fr": "nombreux"
+  },
+  {
+    "id": 756,
+    "en": "major",
+    "tr": "büyük / önemli",
+    "es": "importante",
+    "de": "wesentlich",
+    "fr": "majeur"
+  },
+  {
+    "id": 757,
+    "en": "minor",
+    "tr": "küçük",
+    "es": "menor",
+    "de": "unerheblich",
+    "fr": "mineure"
+  },
+  {
+    "id": 758,
+    "en": "similar",
+    "tr": "benzer",
+    "es": "similar",
+    "de": "ähnlich",
+    "fr": "similaire"
+  },
+  {
+    "id": 759,
+    "en": "different",
+    "tr": "farklı",
+    "es": "diferente",
+    "de": "anders",
+    "fr": "différent"
+  },
+  {
+    "id": 760,
+    "en": "evidence",
+    "tr": "kanıt",
+    "es": "evidencia",
+    "de": "Beweis",
+    "fr": "preuve"
+  },
+  {
+    "id": 761,
+    "en": "approach",
+    "tr": "yaklaşım",
+    "es": "acercarse",
+    "de": "Ansatz",
+    "fr": "approche"
+  },
+  {
+    "id": 762,
+    "en": "method",
+    "tr": "yöntem",
+    "es": "método",
+    "de": "Verfahren",
+    "fr": "méthode"
+  },
+  {
+    "id": 763,
+    "en": "theory",
+    "tr": "teori",
+    "es": "teoría",
+    "de": "Theorie",
+    "fr": "théorie"
+  },
+  {
+    "id": 764,
+    "en": "concept",
+    "tr": "kavram",
+    "es": "concepto",
+    "de": "Konzept",
+    "fr": "concept"
+  },
+  {
+    "id": 765,
+    "en": "factor",
+    "tr": "faktör",
+    "es": "factor",
+    "de": "Faktor",
+    "fr": "facteur"
+  },
+  {
+    "id": 766,
+    "en": "issue",
+    "tr": "mesele",
+    "es": "asunto",
+    "de": "Ausgabe",
+    "fr": "problème"
+  },
+  {
+    "id": 767,
+    "en": "impact",
+    "tr": "etki",
+    "es": "impacto",
+    "de": "Auswirkungen",
+    "fr": "impact"
+  },
+  {
+    "id": 768,
+    "en": "effect",
+    "tr": "etki",
+    "es": "efecto",
+    "de": "Wirkung",
+    "fr": "effet"
+  },
+  {
+    "id": 769,
+    "en": "result",
+    "tr": "sonuç",
+    "es": "resultado",
+    "de": "Ergebnis",
+    "fr": "résultat"
+  },
+  {
+    "id": 770,
+    "en": "process",
+    "tr": "süreç",
+    "es": "proceso",
+    "de": "Verfahren",
+    "fr": "processus"
+  },
+  {
+    "id": 771,
+    "en": "development",
+    "tr": "gelişim",
+    "es": "desarrollo",
+    "de": "Entwicklung",
+    "fr": "développement"
+  },
+  {
+    "id": 772,
+    "en": "research",
+    "tr": "araştırma",
+    "es": "investigación",
+    "de": "Forschung",
+    "fr": "recherche"
+  },
+  {
+    "id": 773,
+    "en": "analysis",
+    "tr": "analiz",
+    "es": "análisis",
+    "de": "Analyse",
+    "fr": "analyse"
+  },
+  {
+    "id": 774,
+    "en": "data",
+    "tr": "veri",
+    "es": "datos",
+    "de": "Daten",
+    "fr": "données"
+  },
+  {
+    "id": 775,
+    "en": "finding",
+    "tr": "bulgu",
+    "es": "descubrimiento",
+    "de": "finden",
+    "fr": "trouver"
+  },
+  {
+    "id": 776,
+    "en": "pattern",
+    "tr": "örüntü",
+    "es": "patrón",
+    "de": "Muster",
+    "fr": "modèle"
+  },
+  {
+    "id": 777,
+    "en": "trend",
+    "tr": "eğilim",
+    "es": "tendencia",
+    "de": "Trend",
+    "fr": "s'orienter"
+  },
+  {
+    "id": 778,
+    "en": "structure",
+    "tr": "yapı",
+    "es": "estructura",
+    "de": "Struktur",
+    "fr": "structure"
+  },
+  {
+    "id": 779,
+    "en": "system",
+    "tr": "sistem",
+    "es": "sistema",
+    "de": "System",
+    "fr": "système"
+  },
+  {
+    "id": 780,
+    "en": "conduct",
+    "tr": "yürütmek",
+    "es": "conducta",
+    "de": "Benehmen",
+    "fr": "conduire"
+  },
+  {
+    "id": 781,
+    "en": "reveal",
+    "tr": "ortaya çıkarmak",
+    "es": "revelar",
+    "de": "aufdecken",
+    "fr": "révéler"
+  },
+  {
+    "id": 782,
+    "en": "indicate",
+    "tr": "göstermek",
+    "es": "indicar",
+    "de": "angeben",
+    "fr": "indiquer"
+  },
+  {
+    "id": 783,
+    "en": "suggest",
+    "tr": "öne sürmek",
+    "es": "sugerir",
+    "de": "vorschlagen",
+    "fr": "suggérer"
+  },
+  {
+    "id": 784,
+    "en": "demonstrate",
+    "tr": "kanıtlamak",
+    "es": "demostrar",
+    "de": "zeigen",
+    "fr": "démontrer"
+  },
+  {
+    "id": 785,
+    "en": "emerge",
+    "tr": "ortaya çıkmak",
+    "es": "surgir",
+    "de": "auftauchen",
+    "fr": "émerger"
+  },
+  {
+    "id": 786,
+    "en": "occur",
+    "tr": "meydana gelmek",
+    "es": "ocurrir",
+    "de": "geschehen",
+    "fr": "se produire"
+  },
+  {
+    "id": 787,
+    "en": "maintain",
+    "tr": "sürdürmek / iddia etmek",
+    "es": "mantener",
+    "de": "pflegen",
+    "fr": "maintenir"
+  },
+  {
+    "id": 788,
+    "en": "examine",
+    "tr": "incelemek",
+    "es": "examinar",
+    "de": "prüfen",
+    "fr": "examiner"
+  },
+  {
+    "id": 789,
+    "en": "assess",
+    "tr": "değerlendirmek",
+    "es": "evaluar",
+    "de": "bewerten",
+    "fr": "évaluer"
+  },
+  {
+    "id": 790,
+    "en": "identify",
+    "tr": "belirlemek",
+    "es": "identificar",
+    "de": "identifizieren",
+    "fr": "identifier"
+  },
+  {
+    "id": 791,
+    "en": "determine",
+    "tr": "tespit etmek",
+    "es": "determinar",
+    "de": "bestimmen",
+    "fr": "déterminer"
+  },
+  {
+    "id": 792,
+    "en": "establish",
+    "tr": "kurmak / ortaya koymak",
+    "es": "establecer",
+    "de": "gründen",
+    "fr": "établir"
+  },
+  {
+    "id": 793,
+    "en": "develop",
+    "tr": "geliştirmek",
+    "es": "desarrollar",
+    "de": "entwickeln",
+    "fr": "développer"
+  },
+  {
+    "id": 794,
+    "en": "improve",
+    "tr": "geliştirmek",
+    "es": "mejorar",
+    "de": "verbessern",
+    "fr": "améliorer"
+  },
+  {
+    "id": 795,
+    "en": "increase",
+    "tr": "artırmak",
+    "es": "aumentar",
+    "de": "Zunahme",
+    "fr": "augmenter"
+  },
+  {
+    "id": 796,
+    "en": "decrease",
+    "tr": "azaltmak",
+    "es": "disminuir",
+    "de": "verringern",
+    "fr": "diminuer"
+  },
+  {
+    "id": 797,
+    "en": "reduce",
+    "tr": "düşürmek",
+    "es": "reducir",
+    "de": "reduzieren",
+    "fr": "réduire"
+  },
+  {
+    "id": 798,
+    "en": "enhance",
+    "tr": "güçlendirmek",
+    "es": "mejorar",
+    "de": "erweitern",
+    "fr": "améliorer"
+  },
+  {
+    "id": 799,
+    "en": "expand",
+    "tr": "genişletmek",
+    "es": "expandir",
+    "de": "expandieren",
+    "fr": "développer"
+  },
+  {
+    "id": 800,
+    "en": "although",
+    "tr": "rağmen",
+    "es": "a pesar de",
+    "de": "Obwohl",
+    "fr": "bien que"
+  },
+  {
+    "id": 801,
+    "en": "however",
+    "tr": "ancak",
+    "es": "sin embargo",
+    "de": "Jedoch",
+    "fr": "cependant"
+  },
+  {
+    "id": 802,
+    "en": "therefore",
+    "tr": "bu yüzden",
+    "es": "por lo tanto",
+    "de": "daher",
+    "fr": "donc"
+  },
+  {
+    "id": 803,
+    "en": "whereas",
+    "tr": "oysa ki",
+    "es": "mientras",
+    "de": "wohingegen",
+    "fr": "alors que"
+  },
+  {
+    "id": 804,
+    "en": "moreover",
+    "tr": "ayrıca",
+    "es": "además",
+    "de": "darüber hinaus",
+    "fr": "de plus"
+  },
+  {
+    "id": 805,
+    "en": "nevertheless",
+    "tr": "yine de",
+    "es": "sin embargo",
+    "de": "Trotzdem",
+    "fr": "néanmoins"
+  },
+  {
+    "id": 806,
+    "en": "thus",
+    "tr": "böylece",
+    "es": "de este modo",
+    "de": "daher",
+    "fr": "ainsi"
+  },
+  {
+    "id": 807,
+    "en": "consequently",
+    "tr": "sonuç olarak",
+    "es": "como consecuencia",
+    "de": "folglich",
+    "fr": "par conséquent"
+  },
+  {
+    "id": 808,
+    "en": "despite",
+    "tr": "-e rağmen",
+    "es": "a pesar de",
+    "de": "trotz",
+    "fr": "malgré"
+  },
+  {
+    "id": 809,
+    "en": "in contrast",
+    "tr": "aksine",
+    "es": "en contraste",
+    "de": "im Gegensatz",
+    "fr": "en revanche"
+  },
+  {
+    "id": 810,
+    "en": "on the other hand",
+    "tr": "öte yandan",
+    "es": "por otro lado",
+    "de": "auf der anderen Seite",
+    "fr": "d'autre part"
+  },
+  {
+    "id": 811,
+    "en": "similarly",
+    "tr": "benzer şekilde",
+    "es": "similarmente",
+    "de": "ähnlich",
+    "fr": "de la même manière"
+  },
+  {
+    "id": 812,
+    "en": "likewise",
+    "tr": "aynı şekilde",
+    "es": "asimismo",
+    "de": "ebenfalls",
+    "fr": "de même"
+  },
+  {
+    "id": 813,
+    "en": "instead",
+    "tr": "yerine",
+    "es": "en cambio",
+    "de": "stattdessen",
+    "fr": "plutôt"
+  },
+  {
+    "id": 814,
+    "en": "otherwise",
+    "tr": "aksi takdirde",
+    "es": "de lo contrario",
+    "de": "ansonsten",
+    "fr": "sinon"
+  },
+  {
+    "id": 815,
+    "en": "meanwhile",
+    "tr": "bu arada",
+    "es": "mientras tanto",
+    "de": "in der Zwischenzeit",
+    "fr": "entre-temps"
+  },
+  {
+    "id": 816,
+    "en": "eventually",
+    "tr": "sonunda",
+    "es": "eventualmente",
+    "de": "letztlich",
+    "fr": "finalement"
+  },
+  {
+    "id": 817,
+    "en": "initially",
+    "tr": "başlangıçta",
+    "es": "inicialmente",
+    "de": "anfänglich",
+    "fr": "initialement"
+  },
+  {
+    "id": 818,
+    "en": "subsequently",
+    "tr": "daha sonra",
+    "es": "después",
+    "de": "anschließend",
+    "fr": "ensuite"
+  },
+  {
+    "id": 819,
+    "en": "currently",
+    "tr": "şu anda",
+    "es": "actualmente",
+    "de": "momentan",
+    "fr": "actuellement"
+  }
+]
